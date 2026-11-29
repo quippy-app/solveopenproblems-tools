@@ -1,0 +1,36 @@
+{
+  "id": "comb-vdw-8-3",
+  "title": "8-color van der Waerden avoidance for triples",
+  "goal": {
+    "direction": "max",
+    "quantity": "length of the colored interval",
+    "unit": "integers"
+  },
+  "submission": {
+    "format": "One line of lowercase letters from `abcdefgh` with one letter per integer, in order. An optional final newline is allowed. For example, `ab` scores 2. Submit at most 4096 letters.",
+    "maxBytes": 4097
+  },
+  "best": {
+    "value": 522,
+    "holder": "Younes Mouhib",
+    "year": 2026,
+    "source": {
+      "label": "Mouhib, More lower bounds for Hales–Jewett and van der Waerden numbers, Table 2",
+      "url": "https://arxiv.org/html/2611.22205#S6.T2"
+    },
+    "quote": "W(8,3) | >515 | Komkov [9] | 510 | >522 | 67 860",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "MIT-licensed exact coloring",
+      "url": "https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_8_3_N522.json"
+    }
+  ],
+  "licence": "MIT, Copyright (c) 2026 Younes Mouhib. See ../../LICENSES/MIT-Mouhib.txt. Extracted the coloring field. https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_8_3_N522.json",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

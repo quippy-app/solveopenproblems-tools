@@ -1,0 +1,40 @@
+{
+  "id": "crypto-certicom-eccp-163",
+  "title": "Certicom ECCp-163 discrete logarithm",
+  "goal": {
+    "direction": "min",
+    "quantity": "solved (0) or not (1)",
+    "unit": "challenge status"
+  },
+  "submission": {
+    "format": "Write one unsigned decimal scalar, for example `2` for a toy target $Q=2P$.",
+    "maxBytes": 128
+  },
+  "best": {
+    "value": 1,
+    "holder": "nobody",
+    "year": 2026,
+    "source": {
+      "label": "Certicom ECC Challenge status",
+      "url": "https://www.certicom.com/content/certicom/en/the-certicom-ecc-challenge.html"
+    },
+    "quote": "All Level II challenges are believed to be computationally infeasible.",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Certicom challenge rules and parameters",
+      "url": "https://www.certicom.com/content/dam/certicom/images/pdfs/challenge-2009.pdf"
+    },
+    {
+      "label": "Certicom curve table",
+      "url": "https://www.certicom.com/en/curves-list"
+    }
+  ],
+  "licence": "Individual mathematical constants from https://www.certicom.com/en/curves-list, transcribed as integers. Only the numerical facts defining this instance are included.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "comb-cage-6-11",
+  "title": "Smallest 6-regular graph of girth 11",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of vertices",
+    "unit": "vertices"
+  },
+  "submission": {
+    "format": "One vertex per line, in order from vertex 0. Each row lists its 6 distinct neighbors as space-separated zero-based indices. List every edge in both directions. For example, the rows `1 2`, `0 2`, `0 1` describe a triangle in the same format. Submit at most 7783 vertices.",
+    "maxBytes": 233490
+  },
+  "best": {
+    "value": 7783,
+    "holder": "Geoffrey Exoo, Jan Goedgebeur, Jorik Jooken, Louis Stubbe and Tibo Van den Eede",
+    "year": 2025,
+    "source": {
+      "label": "Exoo et al., New small regular graphs of given girth, Table 2",
+      "url": "https://arxiv.org/html/2511.07247v2#S4.T2"
+    },
+    "quote": "6 | 11 | 4688 | ? | 7783 | ≥100",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Authors’ graph6 certificate collection",
+      "url": "https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k6_g11_n7783.zip"
+    },
+    {
+      "label": "Exoo et al., New small regular graphs of given girth, Table 2",
+      "url": "https://arxiv.org/html/2511.07247v2#S4.T2"
+    }
+  ],
+  "licence": "GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k6_g11_n7783.zip",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

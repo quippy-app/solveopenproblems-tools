@@ -1,0 +1,40 @@
+{
+  "id": "nt-taxicab-12",
+  "title": "Smallest Taxicab sum with 12 representations",
+  "goal": {
+    "direction": "min",
+    "quantity": "common sum of cubes",
+    "unit": "integer"
+  },
+  "submission": {
+    "format": "Write 12 rows of two positive decimal bases, each at most 64 digits excluding any minus sign. For example, `1 12` and `9 10` on separate rows represent 1729 twice.",
+    "maxBytes": 2048
+  },
+  "best": {
+    "value": "16119148654034302034428760115512552827992287460693283776000",
+    "holder": "Christian Boyer and Jaroslaw Wroblewski",
+    "year": 2008,
+    "source": {
+      "label": "Christian Boyer's decompositions of best known upper bounds",
+      "url": "http://www.christianboyer.com/taxicab/TaxicabUpdated.txt"
+    },
+    "quote": "12\t1\t16119148654034302034428760115512552827992287460693283776000\t21721970100126962640\t18038772102965878680",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Boyer's best known bounds and attribution",
+      "url": "http://www.christianboyer.com/taxicab/"
+    },
+    {
+      "label": "Exact sequence entries and current proved range",
+      "url": "https://oeis.org/A011541/b011541.txt"
+    }
+  ],
+  "licence": "One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cap-set-f3-8",
+  "title": "Largest cap set in eight ternary dimensions",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of points in the cap set",
+    "unit": "points"
+  },
+  "submission": {
+    "format": "Write one point per line as exactly eight digits from 0, 1, and 2. For example, `00000000` and `10000000` on separate lines score 2.",
+    "maxBytes": 65610
+  },
+  "best": {
+    "value": 512,
+    "holder": "Bernardino Romera-Paredes et al. (FunSearch)",
+    "year": 2023,
+    "source": {
+      "label": "Romera-Paredes et al., Nature, Figure 4",
+      "url": "https://www.nature.com/articles/s41586-023-06924-6#Fig4"
+    },
+    "quote": "The function ‘priority’ : Z₃ⁿ → ℝ discovered by FunSearch that results in a cap set of size 512 in n = 8 dimensions.",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "October 2026 status",
+      "url": "https://cairn-commons.com/problems/cap-sets-dim-8"
+    },
+    {
+      "label": "FunSearch baseline data",
+      "url": "https://github.com/google-deepmind/funsearch/blob/main/cap_set/n8_size512.txt"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind FunSearch cap-set data, re-encoded as one digit string per row. https://github.com/google-deepmind/funsearch#license",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

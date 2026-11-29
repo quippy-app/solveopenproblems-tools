@@ -1,0 +1,48 @@
+{
+  "id": "opt-pfsp-ta102",
+  "title": "Permutation flow-shop schedule Ta102",
+  "goal": {
+    "direction": "min",
+    "quantity": "Makespan",
+    "unit": "time units"
+  },
+  "submission": {
+    "format": "Write the 200 job indices, 1 through 200, once each in production order, separated by ASCII whitespace. For a three-job instance, `2 3 1` schedules job 2 first. The durations array in instance.json is indexed by job, then by machine.",
+    "maxBytes": 8192
+  },
+  "best": {
+    "value": 11160,
+    "holder": "Jan Gmys",
+    "year": 2021,
+    "source": {
+      "label": "Brunner v13 best-known schedules, Taillard CSV",
+      "url": "https://zenodo.org/records/24342515/files/Taillard_UB_Schedules_v13.csv?download=1"
+    },
+    "quote": "Ta102,200,20,11153,11160,0,0,0",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Original Taillard benchmark paper",
+      "url": "https://doi.org/10.1016/0377-2217(93)90182-M"
+    },
+    {
+      "label": "ScheduleOpt distribution of the instance",
+      "url": "https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs102.txt"
+    },
+    {
+      "label": "Brunner's November 2026 report",
+      "url": "https://zenodo.org/records/24342704"
+    },
+    {
+      "label": "Gmys 2021 baseline archive",
+      "url": "https://zenodo.org/records/4542886"
+    }
+  ],
+  "licence": "Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs102.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 0 and 0.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

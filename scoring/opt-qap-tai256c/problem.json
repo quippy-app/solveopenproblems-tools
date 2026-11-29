@@ -1,0 +1,44 @@
+{
+  "id": "opt-qap-tai256c",
+  "title": "Quadratic assignment for the Tai256c grey pattern",
+  "goal": {
+    "direction": "min",
+    "quantity": "Quadratic assignment cost",
+    "unit": "cost units"
+  },
+  "submission": {
+    "format": "Write 256 ASCII location indices separated by whitespace, one for each facility in facility order 1 through 256. Use each location index 1 through 256 exactly once. For three facilities, `2 3 1` puts facility 1 at location 2. Read A from flows and B from distances in instance.json.",
+    "maxBytes": 8192
+  },
+  "best": {
+    "value": 44759294,
+    "holder": "ANT result credited to Stützle by QAPLIB",
+    "year": 1997,
+    "source": {
+      "label": "QAPLIB best-known instance table",
+      "url": "https://qaplib.mgi.polymtl.ca/"
+    },
+    "quote": "*  Tai256c  256     44759294 (ANT)      44095032 (NDQCR)          1.48 %",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "QAPLIB data and solution deposit",
+      "url": "https://doi.org/10.7488/ds/3428"
+    },
+    {
+      "label": "Grey-pattern reduction and open status",
+      "url": "https://arxiv.org/abs/2210.15963"
+    },
+    {
+      "label": "Original public record permutation",
+      "url": "https://datashare.ed.ac.uk/bitstreams/4bbab9aa-b7a3-4943-a47e-32d2527467bc/download"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Instance by Éric Taillard and QAPLIB baseline from the University of Edinburgh and Computational Optimization Research at Lehigh deposit (https://doi.org/10.7488/ds/3428), credited to R. E. Burkard, E. Çela, S. E. Karisch, F. Rendl, M. Anjos and P. Hahn. The two matrices from tai256c.dat were converted to JSON and the permutation from tai256c.sln was normalized to ASCII whitespace. End-user terms: https://datashare.ed.ac.uk/bitstreams/94441e29-a786-41bd-b490-f0df26aa9adb/download.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

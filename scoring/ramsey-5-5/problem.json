@@ -1,0 +1,40 @@
+{
+  "id": "ramsey-5-5",
+  "title": "Largest Ramsey graph for 5 versus 5",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of vertices",
+    "unit": "vertices"
+  },
+  "submission": {
+    "format": "The first line gives the positive vertex count. Following lines contain one edge each as two space-separated labels numbered from 0. A file containing only `1` scores 1.",
+    "maxBytes": 7000
+  },
+  "best": {
+    "value": 42,
+    "holder": "Geoffrey Exoo",
+    "year": 1989,
+    "source": {
+      "label": "McKay, Combinatorial Data",
+      "url": "https://users.cecs.anu.edu.au/~bdm/data/ramsey.html"
+    },
+    "quote": "Geoffrey Exoo found several Ramsey(5,5,42)-graphs in 1989.",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Independent literature and construction tracking",
+      "url": "https://leapsinbounds.org/constants/ramsey-5-5/"
+    },
+    {
+      "label": "McKay’s collection of 42-vertex witnesses",
+      "url": "https://users.cecs.anu.edu.au/~bdm/data/r55_42some.g6"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Joint McKay and Radziszowski compilation hosted by Brendan McKay as https://users.cecs.anu.edu.au/~bdm/data/r55_42some.g6. The data license is stated at https://users.cecs.anu.edu.au/~bdm/data/. The first graph was decoded from graph6 to an edge list.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

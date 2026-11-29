@@ -1,0 +1,1122 @@
+# License scope and attribution
+
+Required Notice: Copyright 2026 Quippy App, Inc. (https://solveopenproblems.com/)
+
+The table assigns one set of terms to each content file. Published excerpts
+and attributed mathematical facts retain their original rights status.
+
+| Exact path | Terms |
+| --- | --- |
+| `.github/workflows/ci.yml` | [MIT](LICENSES/MIT.txt) |
+| `.gitignore` | [MIT](LICENSES/MIT.txt) |
+| `NOTICE` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `README.md` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `client/README.md` | [MIT](LICENSES/MIT.txt) |
+| `client/solve.py` | [MIT](LICENSES/MIT.txt) |
+| `docs/checking-rules.md` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/README.md` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-17-4-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-17-4-5/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-17-4-5/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-17-4-5/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-20-6-8/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-20-6-8/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-20-6-8/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-20-6-8/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-30-12-9/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-30-12-9/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-30-12-9/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-30-12-9/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-34-8-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-34-8-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-34-8-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/binary-constant-weight-34-8-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcnl-10-4/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcnl-10-4/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcnl-10-4/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcnl-10-4/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-6-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-6-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-6-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-6-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-5/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-5/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-dna-gcrc-8-5/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-103/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-103/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-103/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-103/verify.py` | [CC0-1.0](LICENSES/CC0-1.0.txt) |
+| `scoring/bio-hp-cubic-124/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-124/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-124/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-124/verify.py` | [CC0-1.0](LICENSES/CC0-1.0.txt) |
+| `scoring/bio-hp-cubic-136/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-136/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-136/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-cubic-136/verify.py` | [CC0-1.0](LICENSES/CC0-1.0.txt) |
+| `scoring/bio-hp-square-100a/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-square-100a/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-square-100a/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-square-100a/verify.py` | [CC-BY-2.0](LICENSES/CC-BY-2.0.txt) |
+| `scoring/bio-hp-square-100b/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-square-100b/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-square-100b/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/bio-hp-square-100b/verify.py` | [CC-BY-2.0](LICENSES/CC-BY-2.0.txt) |
+| `scoring/cap-set-f3-8/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/cap-set-f3-8/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/cap-set-f3-8/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/cap-set-f3-8/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/cap-set-f3-8/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-f2-7-7-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-f2-7-7-7/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-f2-7-7-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-f2-7-7-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-f2-7-7-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-5/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-2-4-5/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-5/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-5/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-7/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-2-4-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-8/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-8/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-2-4-8/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-8/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-4-8/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-5-6/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-5-6/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-2-5-6/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-5-6/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-2-5-6/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-3-3-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-3-3-3/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-3-3-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-3-3-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-3-3-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-5/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-4-4-5/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-5/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-5/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-7/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-4-4-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-4-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-5-6/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-5-6/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-4-5-6/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-5-6/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-4-5-6/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-5-5-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-5-5-5/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/circuit-matmul-q-5-5-5/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-5-5-5/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-matmul-q-5-5-5/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-18/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-18/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-18/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-18/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-18/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-19/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-19/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-19/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-19/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-19/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-20/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-20/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-20/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-20/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-20/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-21/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-21/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-21/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-21/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-21/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-22/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-22/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-22/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-22/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-22/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-23/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-23/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-23/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-23/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-23/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-24/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-24/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-24/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-24/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-24/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-25/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-25/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-25/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-25/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-25/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-26/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-26/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-26/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-26/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-26/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-27/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-27/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-27/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-27/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-27/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-28/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-28/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/circuit-sorting-depth-28/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-28/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/circuit-sorting-depth-28/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-10-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-10-7/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-10-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-10-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-10-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-12-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-12-7/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-12-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-12-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-12-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-14-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-14-7/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-14-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-14-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-14-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-16/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-16/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-3-16/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-16/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-16/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-17/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-17/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-3-17/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-17/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-3-17/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-10/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-10/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-4-10/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-10/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-10/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-11/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-4-11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-4-11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-5-9/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-5-9/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-5-9/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-5-9/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-5-9/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-6-11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-6-11/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-6-11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-6-11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-6-11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-8-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-8-7/baseline.txt` | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
+| `scoring/comb-cage-8-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-8-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-cage-8-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-6/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-6/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/comb-schur-6/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-6/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-6/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-8/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-8/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/comb-schur-8/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-8/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-schur-8/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-10-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-10-3/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/comb-vdw-10-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-10-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-10-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-11-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-11-3/baseline.txt` | [MIT-Mouhib](LICENSES/MIT-Mouhib.txt) |
+| `scoring/comb-vdw-11-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-11-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-11-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-17-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-17-3/baseline.txt` | [MIT-Mouhib](LICENSES/MIT-Mouhib.txt) |
+| `scoring/comb-vdw-17-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-17-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-17-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-8-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-8-3/baseline.txt` | [MIT-Mouhib](LICENSES/MIT-Mouhib.txt) |
+| `scoring/comb-vdw-8-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-8-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/comb-vdw-8-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-131/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-131/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-131/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-131/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-163/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-163/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-163/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-certicom-eccp-163/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1024/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1024/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1024/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1024/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1536/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1536/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1536/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-1536/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-2048/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-2048/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-2048/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-2048/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-280/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-280/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-280/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-280/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-290/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-290/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-290/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-290/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-300/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-300/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-300/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/crypto-rsa-300/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/difference-basis-ratio/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/difference-basis-ratio/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/difference-basis-ratio/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/difference-basis-ratio/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/difference-basis-ratio/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/kissing-number-11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/kissing-number-11/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/kissing-number-11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/kissing-number-11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/kissing-number-11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-4-6/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-4-6/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/matrix-multiplication-3-4-6/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-4-6/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-4-6/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-5-6/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-5-6/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/matrix-multiplication-3-5-6/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-5-6/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-3-5-6/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-4-4-4/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-4-4-4/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/matrix-multiplication-4-4-4/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-4-4-4/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/matrix-multiplication-4-4-4/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i02/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i02/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i02/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i02/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i02/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i02/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i07/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i07/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i07/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i07/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i07/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i07/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i08/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i08/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i08/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i08/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i08/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i08/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i09/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i09/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i09/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i09/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i09/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i09/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i10/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i10/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i10/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i10/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i10/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i10/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i14/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i14/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i14/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i14/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i14/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i14/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i17/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i17/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i17/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i17/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i17/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i17/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i21/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i21/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i21/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i21/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i21/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i21/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i25/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i25/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i25/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i25/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i25/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i25/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i30/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i30/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i30/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/med-ihtc2024-i30/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i30/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-ihtc2024-i30/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-0/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-0/instance.json` | [Etalab-2.0](LICENSES/Etalab-2.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-0/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-0/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-0/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-3/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-3/instance.json` | [Etalab-2.0](LICENSES/Etalab-2.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-3/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-3/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l12-3/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-0/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-0/instance.json` | [Etalab-2.0](LICENSES/Etalab-2.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-0/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-0/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-0/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-1/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-1/instance.json` | [Etalab-2.0](LICENSES/Etalab-2.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-1/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-1/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/med-kidney-exchange-500-26-k3-l6-1/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-10/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-10/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-five-on-sphere-grid-10/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-10/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-10/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-11/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-five-on-sphere-grid-11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-12/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-12/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-five-on-sphere-grid-12/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-12/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-12/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-16/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-16/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-16/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-16/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-20/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-20/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-20/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-20/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-7/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-five-on-sphere-grid-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-8/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-8/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-five-on-sphere-grid-8/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-8/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-8/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-9/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-9/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-five-on-sphere-grid-9/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-9/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-five-on-sphere-grid-9/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-100/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-100/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-isosceles-grid-100/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-100/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-100/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-64/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-64/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/no-isosceles-grid-64/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-64/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/no-isosceles-grid-64/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-11/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-cabtaxi-11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-12/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-12/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-cabtaxi-12/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-12/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cabtaxi-12/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cunningham-2-1147-plus/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cunningham-2-1147-plus/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cunningham-2-1147-plus/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-cunningham-2-1147-plus/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-14-cofactor/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-14-cofactor/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-14-cofactor/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-14-cofactor/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-20-factor/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-20-factor/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-20-factor/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-fermat-20-factor/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-23-min-step/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-23-min-step/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-prime-ap-23-min-step/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-23-min-step/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-23-min-step/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-25-min-start/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-25-min-start/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-prime-ap-25-min-start/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-25-min-start/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-25-min-start/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-27-min-end/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-27-min-end/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-prime-ap-27-min-end/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-27-min-end/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-27-min-end/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-longest/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-longest/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-prime-ap-longest/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-longest/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-prime-ap-longest/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-10/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-10/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-taxicab-10/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-10/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-10/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-11/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-taxicab-11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-12/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-12/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-taxicab-12/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-12/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-12/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-7/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-7/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-taxicab-7/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-7/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-7/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-8/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-8/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-taxicab-8/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-8/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-8/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-9/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-9/baseline.txt` | Mathematical facts (no license) |
+| `scoring/nt-taxicab-9/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-9/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/nt-taxicab-9/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n1001-k43/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n1001-k43/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n1001-k43/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n1001-k43/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n1001-k43/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n733-k159/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n733-k159/baseline.txt` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n733-k159/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n733-k159/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n733-k159/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n733-k159/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n749-k98/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n749-k98/baseline.txt` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n749-k98/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n749-k98/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n749-k98/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n749-k98/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n783-k48/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n783-k48/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n783-k48/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n783-k48/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n783-k48/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n876-k59/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n876-k59/baseline.txt` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n876-k59/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n876-k59/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n876-k59/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n876-k59/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n895-k37/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n895-k37/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n895-k37/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n895-k37/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n895-k37/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n936-k151/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n936-k151/baseline.txt` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n936-k151/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n936-k151/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n936-k151/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n936-k151/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n957-k87/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n957-k87/instance.json` | [MIT-PyVRP](LICENSES/MIT-PyVRP.txt) |
+| `scoring/opt-cvrp-x-n957-k87/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n957-k87/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-cvrp-x-n957-k87/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke11/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke11/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-fjsp-behnke11/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke11/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke11/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke12/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke12/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-fjsp-behnke12/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke12/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke12/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke17/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke17/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-fjsp-behnke17/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke17/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-behnke17/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp05a/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp05a/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-fjsp-dpp05a/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp05a/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp05a/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp06a/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp06a/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-fjsp-dpp06a/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp06a/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-dpp06a/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-mk10/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-mk10/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-fjsp-mk10/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-mk10/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-fjsp-mk10/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu16/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu16/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu16/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu16/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu16/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu16/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu17/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu17/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu17/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu17/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu17/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu17/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu20/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu20/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu20/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu20/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu20/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu20/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu73/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu73/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu73/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-dmu73/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu73/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-dmu73/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta32js/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta32js/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta32js/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta32js/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta32js/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta32js/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta44js/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta44js/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta44js/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta44js/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta44js/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta44js/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta46js/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta46js/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta46js/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta46js/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta46js/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta46js/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta48js/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta48js/baseline.txt` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta48js/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-jsp-ta48js/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta48js/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-jsp-ta48js/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g12/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g12/instance.json` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `scoring/opt-maxcut-g12/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g12/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g12/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g32/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g32/instance.json` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `scoring/opt-maxcut-g32/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g32/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g32/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g33/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g33/instance.json` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `scoring/opt-maxcut-g33/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g33/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g33/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g34/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g34/instance.json` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `scoring/opt-maxcut-g34/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g34/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g34/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g66/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g66/instance.json` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `scoring/opt-maxcut-g66/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g66/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g66/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g67/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g67/instance.json` | [Apache-2.0](LICENSES/Apache-2.0.txt) |
+| `scoring/opt-maxcut-g67/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g67/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-maxcut-g67/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta051/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta051/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta051/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta051/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta051/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta051/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta054/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta054/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta054/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta054/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta054/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta054/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta060/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta060/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta060/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta060/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta060/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta060/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta085/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta085/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta085/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta085/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta085/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta085/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta086/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta086/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta086/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta086/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta086/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta086/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta087/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta087/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta087/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta087/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta087/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta087/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta089/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta089/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta089/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta089/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta089/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta089/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta102/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta102/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-pfsp-ta102/instance.json` | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| `scoring/opt-pfsp-ta102/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta102/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-pfsp-ta102/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-qap-tai256c/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-qap-tai256c/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-qap-tai256c/instance.json` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/opt-qap-tai256c/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-qap-tai256c/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/opt-qap-tai256c/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-107/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-107/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-107/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-107/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-107/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-109/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-109/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-109/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-109/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-109/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-120/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-120/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-120/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-120/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-120/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-76/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-76/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-76/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-76/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-76/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-77/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-77/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-77/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-77/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-77/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-78/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-78/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-78/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-78/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-78/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-79/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-79/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-79/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-79/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-79/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-80/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-80/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-80/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-80/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-80/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-81/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-81/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-81/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-81/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-81/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-82/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-82/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-82/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-82/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-82/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-83/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-83/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-83/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-83/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-83/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-84/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-84/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-84/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-84/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-84/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-85/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-85/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-85/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-85/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-85/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-86/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-86/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-86/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-86/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-86/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-87/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-87/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-87/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-87/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-87/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-88/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-88/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-88/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-88/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-88/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-89/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-89/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-89/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-89/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-89/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-90/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-90/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-90/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-90/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-90/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-91/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-91/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-91/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-91/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-91/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-92/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-92/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-92/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-92/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-92/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-98/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-98/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-98/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-98/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-98/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-99/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-99/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-99/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-99/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-99/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-451/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-451/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-skew-451/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-451/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-451/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-455/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-455/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-skew-455/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-455/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-455/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-457/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-457/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/phys-labs-skew-457/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-457/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/phys-labs-skew-457/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-3-10/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-3-10/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-3-10/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-3-10/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-4-6/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-4-6/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-4-6/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-4-6/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-5-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-5-5/baseline.txt` | [CC-BY-4.0](LICENSES/CC-BY-4.0.txt) |
+| `scoring/ramsey-5-5/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-5-5/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ramsey-5-5/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ring-loading-discrepancy/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ring-loading-discrepancy/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ring-loading-discrepancy/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/ring-loading-discrepancy/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-14/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-14/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-14/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-14/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-14/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-15/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-15/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-15/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-15/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-15/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-18/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-18/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-18/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-18/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-18/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-19/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-19/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-19/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-19/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-19/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-20/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-20/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-20/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-20/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-20/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-21/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-21/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-21/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-21/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-21/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-22/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-22/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-22/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-22/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-22/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-23/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-23/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-23/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-23/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-23/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-24/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-24/baseline.txt` | [MIT-SorterHunter](LICENSES/MIT-SorterHunter.txt) |
+| `scoring/sorting-network-size-24/problem.json` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-24/test_verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `scoring/sorting-network-size-24/verify.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
+| `LICENSES/Apache-2.0.txt` | Reproduced license text or upstream notice for Apache-2.0 |
+| `LICENSES/CC-BY-2.0.txt` | Reproduced license text or upstream notice for CC-BY-2.0 |
+| `LICENSES/CC-BY-4.0.txt` | Reproduced license text or upstream notice for CC-BY-4.0 |
+| `LICENSES/CC-BY-SA-4.0.txt` | Reproduced license text or upstream notice for CC-BY-SA-4.0 |
+| `LICENSES/CC0-1.0.txt` | Reproduced license text or upstream notice for CC0-1.0 |
+| `LICENSES/Etalab-2.0.txt` | Reproduced license text or upstream notice for Etalab-2.0 |
+| `LICENSES/GPL-3.0-only.txt` | Reproduced license text or upstream notice for GPL-3.0-only |
+| `LICENSES/MIT.txt` | Reproduced license text or upstream notice for MIT |
+| `LICENSES/MIT-Mouhib.txt` | Reproduced license text or upstream notice for MIT-Mouhib |
+| `LICENSES/MIT-PyVRP.txt` | Reproduced license text or upstream notice for MIT-PyVRP |
+| `LICENSES/MIT-SorterHunter.txt` | Reproduced license text or upstream notice for MIT-SorterHunter |
+| `LICENSES/PolyForm-Shield-1.0.0.txt` | Reproduced license text or upstream notice for PolyForm-Shield-1.0.0 |
+
+## License text sources
+
+- [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt)
+- [CC-BY-2.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-2.0.txt)
+- [CC-BY-4.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-4.0.txt)
+- [CC-BY-SA-4.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-SA-4.0.txt)
+- [CC0-1.0](https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC0-1.0.txt)
+- [Etalab-2.0](https://raw.githubusercontent.com/DISIC/politique-de-contribution-open-source/master/LICENSE)
+- [GPL-3.0-only](https://www.gnu.org/licenses/gpl-3.0.txt)
+- [MIT](https://opensource.org/license/mit)
+- [MIT-Mouhib](https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/LICENSE)
+- [MIT-PyVRP](https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE)
+- [MIT-SorterHunter](https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/LICENSE)
+- [PolyForm-Shield-1.0.0](https://polyformproject.org/licenses/shield/1.0.0.txt)
+
+## Package data and source credit
+
+- **binary-constant-weight-17-4-5**. No instance or baseline data distributed. Published best: https://aeb.win.tue.nl/codes/Andw.html#d4.
+- **binary-constant-weight-20-6-8**. No instance or baseline data distributed. Published best: https://aeb.win.tue.nl/codes/Andw.html#d6.
+- **binary-constant-weight-30-12-9**. No instance or baseline data distributed. Published best: https://aeb.win.tue.nl/codes/Andw.html#d12.
+- **binary-constant-weight-34-8-7**. No instance or baseline data distributed. Published best: https://aeb.win.tue.nl/codes/Andw.html#d8.
+- **bio-dna-gcnl-10-4**. The model uses only numerical parameters and includes no external instance data or baseline. Published best: https://numaro.tech/research/dna-storage-codes-2026/.
+- **bio-dna-gcrc-6-3**. The model uses only numerical parameters and includes no external instance data or baseline. Published best: https://numaro.tech/research/dna-storage-codes-2026/.
+- **bio-dna-gcrc-8-3**. The model uses only numerical parameters and includes no external instance data or baseline. Published best: https://numaro.tech/research/dna-storage-codes-2026/.
+- **bio-dna-gcrc-8-5**. The model uses only numerical parameters and includes no external instance data or baseline. Published best: https://numaro.tech/research/dna-storage-codes-2026/.
+- **bio-hp-cubic-103**. `verify.py` (embedded sequence). CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Sequence in Boumedine and Bouroubi, Table 1, expanded and cross-checked against Hsu et al., Table II. https://arxiv.org/abs/2105.13226
+- **bio-hp-cubic-124**. `verify.py` (embedded sequence). CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Sequence in Boumedine and Bouroubi, Table 1, expanded and cross-checked against Hsu et al., Table II. https://arxiv.org/abs/2105.13226
+- **bio-hp-cubic-136**. `verify.py` (embedded sequence). CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Sequence in Boumedine and Bouroubi, Table 1, expanded and cross-checked against Hsu et al., Table II. https://arxiv.org/abs/2105.13226
+- **bio-hp-square-100a**. `verify.py` (embedded sequence). CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Sequence expanded from S1-11 in Thachuk, Shmygelska and Hoos, Table 1. https://pmc.ncbi.nlm.nih.gov/articles/PMC2071922/#T1
+- **bio-hp-square-100b**. `verify.py` (embedded sequence). CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Sequence expanded from S1-10 in Thachuk, Shmygelska and Hoos, Table 1. https://pmc.ncbi.nlm.nih.gov/articles/PMC2071922/#T1
+- **cap-set-f3-8**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind FunSearch cap-set data, re-encoded as one digit string per row. https://github.com/google-deepmind/funsearch#license
+- **circuit-matmul-f2-7-7-7**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Medley et al.’s Appendix A certificate, decoded and converted to hexadecimal masks. https://arxiv.org/html/2609.17533
+- **circuit-matmul-q-2-4-5**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-2-4-7**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-2-4-8**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-2-5-6**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-3-3-3**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-4-4-5**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-4-4-7**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-4-5-6**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-matmul-q-5-5-5**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb
+- **circuit-sorting-depth-18**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_18_78_11.json
+- **circuit-sorting-depth-19**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_19_87_11.json
+- **circuit-sorting-depth-20**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_20_93_11.json
+- **circuit-sorting-depth-21**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_21_100_12.json
+- **circuit-sorting-depth-22**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_22_107_12.json
+- **circuit-sorting-depth-23**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_23_116_12.json
+- **circuit-sorting-depth-24**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_24_122_12.json
+- **circuit-sorting-depth-25**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_25_131_13.json
+- **circuit-sorting-depth-26**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_26_141_13.json
+- **circuit-sorting-depth-27**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_27_152_13.json
+- **circuit-sorting-depth-28**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_28_159_13.json
+- **comb-cage-10-7**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k10_g7_n1608.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-12-7**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k12_g7_n2890.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-14-7**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k14_g7_n4716.zip The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-3-16**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/genLifts/data/graphs/cage/n936_k3_g16.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-3-17**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/genLifts/data/graphs/cage/n2048_k3_g17.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-4-10**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/genLifts/data/graphs/cage/n320_k4_g10.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-4-11**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k4_g11_n713.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-5-9**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/genLifts/data/graphs/cage/n1056_k5_g9.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-6-11**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k6_g11_n7783.zip The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-cage-8-7**. `baseline.txt`. GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/excision/graphs/recordGraphs/k8_g7_n774.g6 The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **comb-schur-6**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Chen, Zhu and Long’s Section 1 partition, converted to one letter per integer. https://arxiv.org/abs/2610.31362
+- **comb-schur-7**. No data shipped. The author’s arXiv deposit lists a non-exclusive distribution license. Published best: https://arxiv.org/abs/2107.03560.
+- **comb-schur-8**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Generated from Chen, Zhu and Long’s licensed six-color partition and the mathematical recipe they cite (Bengone et al., Table II). https://arxiv.org/abs/2610.31362
+- **comb-vdw-10-3**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). John Baur’s coloring from https://zenodo.org/records/23853961, re-encoded as one line.
+- **comb-vdw-11-3**. `baseline.txt`. MIT, Copyright (c) 2026 Younes Mouhib. See ../../LICENSES/MIT-Mouhib.txt. Extracted the coloring field. https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_11_3_N1193.json
+- **comb-vdw-17-3**. `baseline.txt`. MIT, Copyright (c) 2026 Younes Mouhib. See ../../LICENSES/MIT-Mouhib.txt. Extracted the coloring field. https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_17_3_N3620.json
+- **comb-vdw-8-3**. `baseline.txt`. MIT, Copyright (c) 2026 Younes Mouhib. See ../../LICENSES/MIT-Mouhib.txt. Extracted the coloring field. https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_8_3_N522.json
+- **crypto-certicom-eccp-131**. `verify.py` (published numerical facts). Individual mathematical constants from https://www.certicom.com/en/curves-list, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-certicom-eccp-163**. `verify.py` (published numerical facts). Individual mathematical constants from https://www.certicom.com/en/curves-list, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-rsa-1024**. `verify.py` (published numerical facts). Individual mathematical constants from https://web.archive.org/web/20130921041734/http://www.emc.com/emc-plus/rsa-labs/historical/the-rsa-challenge-numbers.htm, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-rsa-1536**. `verify.py` (published numerical facts). Individual mathematical constants from https://web.archive.org/web/20130921041734/http://www.emc.com/emc-plus/rsa-labs/historical/the-rsa-challenge-numbers.htm, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-rsa-2048**. `verify.py` (published numerical facts). Individual mathematical constants from https://web.archive.org/web/20130921041734/http://www.emc.com/emc-plus/rsa-labs/historical/the-rsa-challenge-numbers.htm, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-rsa-280**. `verify.py` (published numerical facts). Individual mathematical constants from http://www.ontko.com/pub/rayo/primes/rsa_fact.html, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-rsa-290**. `verify.py` (published numerical facts). Individual mathematical constants from http://www.ontko.com/pub/rayo/primes/rsa_fact.html, transcribed as integers. Only the numerical facts defining this instance are included.
+- **crypto-rsa-300**. `verify.py` (published numerical facts). Individual mathematical constants from http://www.ontko.com/pub/rayo/primes/rsa_fact.html, transcribed as integers. Only the numerical facts defining this instance are included.
+- **difference-basis-ratio**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/difference_bases/difference_bases.ipynb. Coordinates or integers re-encoded as plain text.
+- **kissing-number-11**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bianchi et al., Appendix B. Reconstructed the three support layers by exact cover, expanded sign patterns, scaled rays to clear denominators, and wrote plain text.
+- **matrix-multiplication-3-4-6**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind data, https://github.com/google-deepmind/alphaevolve_results/blob/master/mathematical_results.ipynb. Transposed the output factor to row-major order and rewrote the exact half-integer entries with common denominator 2.
+- **matrix-multiplication-3-5-6**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind data, https://github.com/google-deepmind/alphaevolve_results/blob/master/mathematical_results.ipynb. Transposed the output factor to row-major order and rewrote the exact half-integer entries with common denominator 2.
+- **matrix-multiplication-4-4-4**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind data, https://github.com/google-deepmind/alphaevolve_results/blob/master/mathematical_results.ipynb. Transposed the output factor to row-major order and rewrote the exact half-integer entries with common denominator 2.
+- **med-ihtc2024-i02**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i02.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i02.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i07**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i07.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i07.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i08**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i08.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i08.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i09**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i09.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i09.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i10**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i10.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i10.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i14**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i14.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i14.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i17**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i17.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i17.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i21**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i21.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i21.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i25**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i25.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i25.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-ihtc2024-i30**. `baseline.txt`, `instance.json`. instance.json is the unmodified IHTC 2024 public benchmark i30.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i30.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.
+- **med-kidney-exchange-500-26-k3-l12-0**. `instance.json`. Etalab Open Licence 2.0 (https://spdx.org/licenses/etalab-2.0.html), KEP_hard dataset v2.0 by Petris et al., https://doi.org/10.57745/IHQAPY. Converted KEP_p500_n26_k3_l12_0.txt from an integer matrix to zero-based directed arc triples, omitting only entries marked unavailable (−1).
+- **med-kidney-exchange-500-26-k3-l12-3**. `instance.json`. Etalab Open Licence 2.0 (https://spdx.org/licenses/etalab-2.0.html), KEP_hard dataset v2.0 by Petris et al., https://doi.org/10.57745/IHQAPY. Converted KEP_p500_n26_k3_l12_3.txt from an integer matrix to zero-based directed arc triples, omitting only entries marked unavailable (−1).
+- **med-kidney-exchange-500-26-k3-l6-0**. `instance.json`. Etalab Open Licence 2.0 (https://spdx.org/licenses/etalab-2.0.html), KEP_hard dataset v2.0 by Petris et al., https://doi.org/10.57745/IHQAPY. Converted KEP_p500_n26_k3_l6_0.txt from an integer matrix to zero-based directed arc triples, omitting only entries marked unavailable (−1).
+- **med-kidney-exchange-500-26-k3-l6-1**. `instance.json`. Etalab Open Licence 2.0 (https://spdx.org/licenses/etalab-2.0.html), KEP_hard dataset v2.0 by Petris et al., https://doi.org/10.57745/IHQAPY. Converted KEP_p500_n26_k3_l6_1.txt from an integer matrix to zero-based directed arc triples, omitting only entries marked unavailable (−1).
+- **no-five-on-sphere-grid-10**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-five-on-sphere-grid-11**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-five-on-sphere-grid-12**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-five-on-sphere-grid-16**. No instance or baseline data distributed. Published best: https://github.com/hashkanna/mendel-evolve/blob/9e82377499ea58bf883537257421b04a97f94e4e/results/no5sphere/certificates/n16_44.json.
+- **no-five-on-sphere-grid-20**. No instance or baseline data distributed. Published best: https://github.com/hashkanna/mendel-evolve/blob/9e82377499ea58bf883537257421b04a97f94e4e/results/no5sphere/certificates/n20_54.json.
+- **no-five-on-sphere-grid-7**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-five-on-sphere-grid-8**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-five-on-sphere-grid-9**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-isosceles-grid-100**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/subsets_of_the_grid_with_no_isosceles_triangles/subsets_of_the_grid_with_no_isosceles_triangles.ipynb. Coordinates or integers re-encoded as plain text.
+- **no-isosceles-grid-64**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/subsets_of_the_grid_with_no_isosceles_triangles/subsets_of_the_grid_with_no_isosceles_triangles.ipynb. Coordinates or integers re-encoded as plain text.
+- **nt-cabtaxi-11**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/CabtaxiUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-cabtaxi-12**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/CabtaxiUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-cunningham-2-1147-plus**. `verify.py` (published numerical facts). Individual mathematical constants from https://homes.cerias.purdue.edu/~ssw/cun/appc1126.txt, transcribed as integers. Only the numerical facts defining this instance are included.
+- **nt-fermat-14-cofactor**. `verify.py` (published numerical facts). Individual mathematical constants from http://www.prothsearch.com/fermat.html#Incomplete, transcribed as integers. Only the numerical facts defining this instance are included.
+- **nt-fermat-20-factor**. No third-party files are included. The verifier uses the mathematical definition of F20. Published best: http://www.prothsearch.com/fermat.html#Composite.
+- **nt-prime-ap-23-min-step**. `baseline.txt`. One published mathematical witness from https://www.pzktupel.de/PAP/aprecords.php#minimal, transcribed into submission format. Only the numerical facts needed to specify this identity are included. Primorial notation is expanded to start and step.
+- **nt-prime-ap-25-min-start**. `baseline.txt`. One published mathematical witness from https://www.pzktupel.de/PAP/aprecords.php#minimalstart, transcribed into submission format. Only the numerical facts needed to specify this identity are included. Primorial notation is expanded to start and step.
+- **nt-prime-ap-27-min-end**. `baseline.txt`. One published mathematical witness from https://www.pzktupel.de/PAP/aprecords.php#minimalend, transcribed into submission format. Only the numerical facts needed to specify this identity are included. Primorial notation is expanded to start and step.
+- **nt-prime-ap-longest**. `baseline.txt`. One published mathematical witness from https://www.pzktupel.de/Documents/First_AP27.pdf, transcribed into submission format. Only the numerical facts needed to specify this identity are included. Primorial notation is expanded to start and step.
+- **nt-taxicab-10**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-taxicab-11**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-taxicab-12**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-taxicab-7**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-taxicab-8**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **nt-taxicab-9**. `baseline.txt`. One published mathematical witness from http://www.christianboyer.com/taxicab/TaxicabUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.
+- **opt-cvrp-x-n1001-k43**. `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n1001-k43.vrp converted to a node matrix in original TSPLIB order.
+- **opt-cvrp-x-n733-k159**. `baseline.txt`, `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n733-k159.vrp converted to a node matrix in original TSPLIB order. Record routes credited to Eduardo Queiroga, Eduardo Uchoa and Ruslan Sadykov, from https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n733-k159.sol; removed route labels and cost and converted customer IDs back to the instance IDs.
+- **opt-cvrp-x-n749-k98**. `baseline.txt`, `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n749-k98.vrp converted to a node matrix in original TSPLIB order. Record routes credited to Eduardo Queiroga, Eduardo Uchoa and Ruslan Sadykov, from https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n749-k98.sol; removed route labels and cost and converted customer IDs back to the instance IDs.
+- **opt-cvrp-x-n783-k48**. `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n783-k48.vrp converted to a node matrix in original TSPLIB order.
+- **opt-cvrp-x-n876-k59**. `baseline.txt`, `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n876-k59.vrp converted to a node matrix in original TSPLIB order. Record routes credited to Thibaut Vidal, from https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n876-k59.sol; removed route labels and cost and converted customer IDs back to the instance IDs.
+- **opt-cvrp-x-n895-k37**. `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n895-k37.vrp converted to a node matrix in original TSPLIB order.
+- **opt-cvrp-x-n936-k151**. `baseline.txt`, `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n936-k151.vrp converted to a node matrix in original TSPLIB order. Record routes credited to Eduardo Queiroga, Eduardo Uchoa and Ruslan Sadykov, from https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n936-k151.sol; removed route labels and cost and converted customer IDs back to the instance IDs.
+- **opt-cvrp-x-n957-k87**. `instance.json`. MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n957-k87.vrp converted to a node matrix in original TSPLIB order.
+- **opt-fjsp-behnke11**. `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Dennis Behnke and Martin Josef Geiger for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/behnke11.json. Instance data converted to ordered machine-duration options and precedence pairs. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-fjsp-behnke12**. `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Dennis Behnke and Martin Josef Geiger for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/behnke12.json. Instance data converted to ordered machine-duration options and precedence pairs. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-fjsp-behnke17**. `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Dennis Behnke and Martin Josef Geiger for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/behnke17.json. Instance data converted to ordered machine-duration options and precedence pairs. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-fjsp-dpp05a**. `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Stéphane Dauzère-Pérès and Jesper Paulli for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/dpp05a.json. Instance data converted to ordered machine-duration options and precedence pairs. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-fjsp-dpp06a**. `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Stéphane Dauzère-Pérès and Jesper Paulli for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/dpp06a.json. Instance data converted to ordered machine-duration options and precedence pairs. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-fjsp-mk10**. `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Paolo Brandimarte for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/mk10.json. Instance data converted to ordered machine-duration options and precedence pairs. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-dmu16**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Erol Demirkol, Sanjay Mehta and Reha Uzsoy for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/dmu16.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Hernan Diaz Rodriguez. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-dmu17**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Erol Demirkol, Sanjay Mehta and Reha Uzsoy for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/dmu17.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Diego Olivier Fernandez Pons (OptalCP). The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-dmu20**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Erol Demirkol, Sanjay Mehta and Reha Uzsoy for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/dmu20.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Mingjie Li, Jin-Kao Hao and Qinghua Wu. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-dmu73**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Erol Demirkol, Sanjay Mehta and Reha Uzsoy for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/dmu73.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Qihao Liu, Xinyu Li and Liang Gao. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-ta32js**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Éric Taillard for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/ta32js.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Qihao Liu, Xinyu Li and Liang Gao. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-ta44js**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Éric Taillard for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/ta44js.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Qihao Liu, Xinyu Li and Liang Gao. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-ta46js**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Éric Taillard for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/ta46js.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Qihao Liu, Xinyu Li and Liang Gao. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-jsp-ta48js**. `baseline.txt`, `instance.json`. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Éric Taillard for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/ta48js.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Recorded solution credited to Oleg V. Shylo and Hossein Shams. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-maxcut-g12**. `instance.json`. Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G12.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.
+- **opt-maxcut-g32**. `instance.json`. Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G32.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.
+- **opt-maxcut-g33**. `instance.json`. Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G33.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.
+- **opt-maxcut-g34**. `instance.json`. Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G34.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.
+- **opt-maxcut-g66**. `instance.json`. Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G66.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.
+- **opt-maxcut-g67**. `instance.json`. Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G67.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.
+- **opt-pfsp-ta051**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs051.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 0 and 0. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta054**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs054.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 0 and 0. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta060**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs060.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 0 and 103. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta085**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs085.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 101 and 101. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta086**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs086.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 100 and 107. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta087**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs087.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 101 and 101. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta089**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs089.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 100 and 100. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-pfsp-ta102**. `baseline.txt`, `instance.json`. Instance credited to Éric Taillard, from the ScheduleOpt CC BY-SA 4.0 distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE, https://creativecommons.org/licenses/by-sa/4.0/, https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/permutation%20flowshop/instances/Taillard1993/tfs102.txt), converted to a job-by-machine duration matrix. baseline.txt is the permutation column, whitespace normalized, from Olivier Brunner's CC BY 4.0 v13 archive (https://zenodo.org/records/24342515, https://creativecommons.org/licenses/by/4.0/). The record and baseline source codes in the CSV are 0 and 0. The checker is independently written and reads a separate data file. Its PolyForm Shield license and the data license apply independently.
+- **opt-qap-tai256c**. `baseline.txt`, `instance.json`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Instance by Éric Taillard and QAPLIB baseline from the University of Edinburgh and Computational Optimization Research at Lehigh deposit (https://doi.org/10.7488/ds/3428), credited to R. E. Burkard, E. Çela, S. E. Karisch, F. Rendl, M. Anjos and P. Hahn. The two matrices from tai256c.dat were converted to JSON and the permutation from tai256c.sln was normalized to ASCII whitespace. End-user terms: https://datashare.ed.ac.uk/bitstreams/94441e29-a786-41bd-b490-f0df26aa9adb/download.
+- **phys-labs-107**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2
+- **phys-labs-109**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2
+- **phys-labs-120**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2
+- **phys-labs-76**. `baseline.txt`. QOBLIB reference solution labs076.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs076.bst.sol
+- **phys-labs-77**. `baseline.txt`. QOBLIB reference solution labs077.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs077.bst.sol
+- **phys-labs-78**. `baseline.txt`. QOBLIB reference solution labs078.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs078.bst.sol
+- **phys-labs-79**. `baseline.txt`. QOBLIB reference solution labs079.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs079.bst.sol
+- **phys-labs-80**. `baseline.txt`. QOBLIB reference solution labs080.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs080.bst.sol
+- **phys-labs-81**. `baseline.txt`. QOBLIB reference solution labs081.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs081.bst.sol
+- **phys-labs-82**. `baseline.txt`. QOBLIB reference solution labs082.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs082.bst.sol
+- **phys-labs-83**. `baseline.txt`. QOBLIB reference solution labs083.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs083.bst.sol
+- **phys-labs-84**. `baseline.txt`. QOBLIB reference solution labs084.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs084.bst.sol
+- **phys-labs-85**. `baseline.txt`. QOBLIB reference solution labs085.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs085.bst.sol
+- **phys-labs-86**. `baseline.txt`. QOBLIB reference solution labs086.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs086.bst.sol
+- **phys-labs-87**. `baseline.txt`. QOBLIB reference solution labs087.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs087.bst.sol
+- **phys-labs-88**. `baseline.txt`. QOBLIB reference solution labs088.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs088.bst.sol
+- **phys-labs-89**. `baseline.txt`. QOBLIB reference solution labs089.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs089.bst.sol
+- **phys-labs-90**. `baseline.txt`. QOBLIB reference solution labs090.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs090.bst.sol
+- **phys-labs-91**. `baseline.txt`. QOBLIB reference solution labs091.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs091.bst.sol
+- **phys-labs-92**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2
+- **phys-labs-98**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2
+- **phys-labs-99**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2
+- **phys-labs-skew-451**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the fixed-length bit sequence in Pšeničnik et al., Table 3. https://arxiv.org/html/2607.09688#Sx4.T3
+- **phys-labs-skew-455**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the fixed-length bit sequence in Pšeničnik et al., Table 3. https://arxiv.org/html/2607.09688#Sx4.T3
+- **phys-labs-skew-457**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the fixed-length bit sequence in Pšeničnik et al., Table 3. https://arxiv.org/html/2607.09688#Sx4.T3
+- **ramsey-3-10**. No instance or baseline data distributed. Published best: https://isu.indstate.edu/ge/RAMSEY/r.3.10.html.
+- **ramsey-4-6**. No instance or baseline data distributed. Published best: https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i1p66.
+- **ramsey-5-5**. `baseline.txt`. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Joint McKay and Radziszowski compilation hosted by Brendan McKay as https://users.cecs.anu.edu.au/~bdm/data/r55_42some.g6. The data license is stated at https://users.cecs.anu.edu.au/~bdm/data/. The first graph was decoded from graph6 to an edge list.
+- **ring-loading-discrepancy**. No instance or baseline data distributed. Published best: https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12.
+- **sorting-network-size-14**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_14_51_10.json
+- **sorting-network-size-15**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_15_56_10.json
+- **sorting-network-size-18**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_18_77_12.json
+- **sorting-network-size-19**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_19_85_12.json
+- **sorting-network-size-20**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_20_91_12.json
+- **sorting-network-size-21**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_21_99_15.json
+- **sorting-network-size-22**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_22_106_13.json
+- **sorting-network-size-23**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_23_114_14.json
+- **sorting-network-size-24**. `baseline.txt`. MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_24_120_13.json

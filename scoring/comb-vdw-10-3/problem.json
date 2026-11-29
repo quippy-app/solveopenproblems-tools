@@ -1,0 +1,36 @@
+{
+  "id": "comb-vdw-10-3",
+  "title": "10-color van der Waerden avoidance for triples",
+  "goal": {
+    "direction": "max",
+    "quantity": "length of the colored interval",
+    "unit": "integers"
+  },
+  "submission": {
+    "format": "One line of lowercase letters from `abcdefghij` with one letter per integer, in order. An optional final newline is allowed. For example, `ab` scores 2. Submit at most 4096 letters.",
+    "maxBytes": 4097
+  },
+  "best": {
+    "value": 938,
+    "holder": "John Baur",
+    "year": 2026,
+    "source": {
+      "label": "John Baur’s explicit ten-color certificate",
+      "url": "https://zenodo.org/records/23853961"
+    },
+    "quote": "An explicit ten-color certificate for the van der Waerden lower bound W(10,3) > 938",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Mouhib, More lower bounds for Hales–Jewett and van der Waerden numbers, Table 2",
+      "url": "https://arxiv.org/html/2611.22205#S6.T2"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). John Baur’s coloring from https://zenodo.org/records/23853961, re-encoded as one line.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

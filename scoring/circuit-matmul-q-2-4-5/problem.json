@@ -1,0 +1,40 @@
+{
+  "id": "circuit-matmul-q-2-4-5",
+  "title": "Rational matrix multiplication rank for 2 by 4 by 5",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of bilinear multiplications",
+    "unit": "multiplications"
+  },
+  "submission": {
+    "format": "First give a positive common denominator $D$. Then give one space-separated row per term, with 8 coefficients for $A$, 20 for $B$, and 10 for the output, all in row-major order. Write each as a signed integer numerator representing its value divided by $D$. Denominator and numerators use at most 12 digits each. In the analogous scalar case, the lines `1` and `1 1 1` give one term.",
+    "maxBytes": 21293
+  },
+  "best": {
+    "value": 32,
+    "holder": "Alexander Novikov et al. (AlphaEvolve)",
+    "year": 2025,
+    "source": {
+      "label": "Novikov et al., AlphaEvolve, Table 3",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf#page=34"
+    },
+    "quote": "⟨2, 4, 5⟩ | 33 [42] | 32",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Google DeepMind’s CC BY 4.0 data notebook",
+      "url": "https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb"
+    },
+    {
+      "label": "Sedoglavic’s current catalogue",
+      "url": "https://fmm.univ-lille.fr/#2x4x5"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind’s AlphaEvolve certificate data, written with a shared denominator and row-major output. https://github.com/google-deepmind/alphaevolve_results/blob/4226acbf237ff9ad10ba7673a2af127a2d8a5971/mathematical_results.ipynb",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

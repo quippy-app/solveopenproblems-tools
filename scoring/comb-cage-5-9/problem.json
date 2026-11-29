@@ -1,0 +1,40 @@
+{
+  "id": "comb-cage-5-9",
+  "title": "Smallest 5-regular graph of girth 9",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of vertices",
+    "unit": "vertices"
+  },
+  "submission": {
+    "format": "One vertex per line, in order from vertex 0. Each row lists its 5 distinct neighbors as space-separated zero-based indices. List every edge in both directions. For example, the rows `1 2`, `0 2`, `0 1` describe a triangle in the same format. Submit at most 1056 vertices.",
+    "maxBytes": 26400
+  },
+  "best": {
+    "value": 1056,
+    "holder": "AGT-Kulak graph theory group (deposited by Louis790)",
+    "year": 2026,
+    "source": {
+      "label": "Authors’ construction update of November 26, 2026",
+      "url": "https://github.com/AGT-Kulak/smallRegGirthGraphs/commit/8031c913c757ff2504e307c14faa063c79716785"
+    },
+    "quote": "Add (5,9)-graph on 1056 vertices",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Authors’ graph6 certificate collection",
+      "url": "https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/genLifts/data/graphs/cage/n1056_k5_g9.g6"
+    },
+    {
+      "label": "Exoo et al., New small regular graphs of given girth, Table 2",
+      "url": "https://arxiv.org/html/2511.07247v2#S4.T2"
+    }
+  ],
+  "licence": "GPL-3.0, see ../../LICENSES/GPL-3.0-only.txt. On November 28, 2026, converted the authors’ first graph6 graph to zero-based adjacency rows. https://github.com/AGT-Kulak/smallRegGirthGraphs/blob/8031c913c757ff2504e307c14faa063c79716785/genLifts/data/graphs/cage/n1056_k5_g9.g6",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

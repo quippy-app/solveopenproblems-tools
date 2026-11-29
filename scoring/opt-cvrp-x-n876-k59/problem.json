@@ -1,0 +1,52 @@
+{
+  "id": "opt-cvrp-x-n876-k59",
+  "title": "Capacitated vehicle routing X-n876-k59",
+  "goal": {
+    "direction": "min",
+    "quantity": "Total rounded route distance",
+    "unit": "grid distance units"
+  },
+  "submission": {
+    "format": "Write one nonempty route per ASCII line, with customer IDs 2 through 876 separated by spaces. For example, `2 5 4` visits those customers in that order. Depot 1 is implicit at both ends. The nodes array in instance.json lists [x, y, demand] by ascending node ID, starting with the depot.",
+    "maxBytes": 16384
+  },
+  "best": {
+    "value": 99299,
+    "holder": "Thibaut Vidal",
+    "year": 2020,
+    "source": {
+      "label": "CVRPLIB Set X best-known upper bounds and optimality flags",
+      "url": "https://galgos.inf.puc-rio.br/cvrplib/en/cvrp/instances"
+    },
+    "quote": "| X-n876-k59 | $875$ | $59$ | $764$ | $99{,}299$ | no | No differences from set X |",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Original benchmark paper",
+      "url": "https://doi.org/10.1016/j.ejor.2016.08.012"
+    },
+    {
+      "label": "CVRPLIB scoring conventions",
+      "url": "https://galgos.inf.puc-rio.br/cvrplib/en/cvrp"
+    },
+    {
+      "label": "CVRPLIB record update and credit",
+      "url": "https://galgos.inf.puc-rio.br/cvrplib/en/updates/?page=5"
+    },
+    {
+      "label": "Redistributable instance",
+      "url": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n876-k59.vrp"
+    },
+    {
+      "label": "Redistributable record routes",
+      "url": "https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n876-k59.sol"
+    }
+  ],
+  "licence": "MIT-licensed PyVRP/Instances distribution, copyright (c) 2023 PyVRP, full license embedded in instance.json and https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/LICENSE. Instance credited to Eduardo Uchoa, Diego Pecin, Artur Pessoa, Marcus Poggi, Anand Subramanian and Thibaut Vidal; original .vrp https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n876-k59.vrp converted to a node matrix in original TSPLIB order. Record routes credited to Thibaut Vidal, from https://github.com/PyVRP/Instances/blob/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n876-k59.sol; removed route labels and cost and converted customer IDs back to the instance IDs.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "comb-schur-6",
+  "title": "Longest 6-color sum-free interval",
+  "goal": {
+    "direction": "max",
+    "quantity": "length of the colored interval",
+    "unit": "integers"
+  },
+  "submission": {
+    "format": "One line of lowercase letters from `abcdef` with one letter per integer, in order. An optional final newline is allowed. For example, `ab` scores 2. Submit at most 4096 letters.",
+    "maxBytes": 4097
+  },
+  "best": {
+    "value": 537,
+    "holder": "Zhiyang Chen, Ligeng Zhu and Fan Long",
+    "year": 2026,
+    "source": {
+      "label": "Chen, Zhu and Long, A new lower bound for the sixth Schur number, Table 1",
+      "url": "https://arxiv.org/html/2610.31362v1#S2.T1"
+    },
+    "quote": "S(6) | 536 | 537 | Fredricksen–Sweet [7]",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Explicit partition in Section 1",
+      "url": "https://arxiv.org/html/2610.31362v1#S1"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Chen, Zhu and Long’s Section 1 partition, converted to one letter per integer. https://arxiv.org/abs/2610.31362",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

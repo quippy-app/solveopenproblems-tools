@@ -1,0 +1,40 @@
+{
+  "id": "sorting-network-size-22",
+  "title": "Fewest comparators for sorting 22 inputs",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of comparators",
+    "unit": "comparators"
+  },
+  "submission": {
+    "format": "Write 1 to 231 rows in execution order, each with two decimal wire indices $0≤i<j<22$ separated by spaces. For example, `0 1` is a comparator row.",
+    "maxBytes": 1848
+  },
+  "best": {
+    "value": 106,
+    "holder": "Bert Dobbelaere (SorterHunter)",
+    "year": 2022,
+    "source": {
+      "label": "Dobbelaere, Smallest and fastest sorting networks",
+      "url": "https://bertdobbelaere.github.io/sorting_networks.html#N22L106D13"
+    },
+    "quote": "Sorting network for 22 inputs, 106 CEs, 13 layers:",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "MIT-licensed baseline network",
+      "url": "https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_22_106_13.json"
+    },
+    {
+      "label": "January 2022 catalogue snapshot",
+      "url": "https://github.com/bertdobbelaere/bertdobbelaere.github.io/blob/cf093127771e/sorting_networks.html"
+    }
+  ],
+  "licence": "MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Networks converted from JSON to comparator rows. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_22_106_13.json",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

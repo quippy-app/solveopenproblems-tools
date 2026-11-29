@@ -1,0 +1,48 @@
+{
+  "id": "nt-prime-ap-27-min-end",
+  "title": "Prime progression of length 27 with smallest end",
+  "goal": {
+    "direction": "min",
+    "quantity": "last prime",
+    "unit": "prime"
+  },
+  "submission": {
+    "format": "Write the unsigned decimal start and step on the first line separated by spaces. A three-term example is `3 2` for the primes 3, 5 and 7. For each prime at least 2^64, add a proof row `n a q^e ...` in increasing order of n. Each q must be below 2^64 or certified earlier, each q^e must be the complete power of q in n−1, and their product must exceed the square root of n. The same Pocklington witness a must work for all q on that row. At most 256 witness checks are allowed, counting one per row plus one per prime power.",
+    "maxBytes": 32768
+  },
+  "best": {
+    "value": "696112717486210091",
+    "holder": "Rob Gahan, PrimeGrid AP26",
+    "year": 2019,
+    "source": {
+      "label": "Andersen and Luhn's maintained prime progression tables",
+      "url": "https://www.pzktupel.de/PAP/aprecords.php#minimalend"
+    },
+    "quote": "27 (1006686614 + 81292139 • n) • 23# + 31695731 696112717486210091 0..26 18 23 Sep 2019 Rob Gahan, PrimeGrid, AP26",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Current table of largest known progressions",
+      "url": "https://www.pzktupel.de/PAP/aprecords.php#records"
+    },
+    {
+      "label": "PrimeGrid's first AP27 announcement and terms",
+      "url": "https://www.pzktupel.de/Documents/First_AP27.pdf"
+    },
+    {
+      "label": "Pocklington primality theorem",
+      "url": "https://t5k.org/prove/prove3_1.html"
+    },
+    {
+      "label": "Exhaustive seven-base primality test below 2^64",
+      "url": "https://miller-rabin.appspot.com/"
+    }
+  ],
+  "licence": "One published mathematical witness from https://www.pzktupel.de/PAP/aprecords.php#minimalend, transcribed into submission format. Only the numerical facts needed to specify this identity are included. Primorial notation is expanded to start and step.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nt-fermat-14-cofactor",
+  "title": "Factor the remaining cofactor of Fermat number F14",
+  "goal": {
+    "direction": "min",
+    "quantity": "solved (0) or not (1)",
+    "unit": "challenge status"
+  },
+  "submission": {
+    "format": "Write one unsigned decimal divisor of up to 2441 digits. For the example cofactor 91, use `7`.",
+    "maxBytes": 2500
+  },
+  "best": {
+    "value": 1,
+    "holder": "nobody",
+    "year": 2026,
+    "source": {
+      "label": "Wilfrid Keller’s Fermat factorisation status",
+      "url": "http://www.prothsearch.com/fermat.html#Incomplete"
+    },
+    "quote": "F 14 = 116928085873074369829035993834596371340386703423373313 · C4880",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "FermatSearch project status",
+      "url": "https://www.fermatsearch.org/factors/factors.php"
+    }
+  ],
+  "licence": "Individual mathematical constants from http://www.prothsearch.com/fermat.html#Incomplete, transcribed as integers. Only the numerical facts defining this instance are included.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

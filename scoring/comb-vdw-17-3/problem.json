@@ -1,0 +1,36 @@
+{
+  "id": "comb-vdw-17-3",
+  "title": "17-color van der Waerden avoidance for triples",
+  "goal": {
+    "direction": "max",
+    "quantity": "length of the colored interval",
+    "unit": "integers"
+  },
+  "submission": {
+    "format": "One line of lowercase letters from `abcdefghijklmnopq` with one letter per integer, in order. An optional final newline is allowed. For example, `ab` scores 2. Submit at most 10860 letters.",
+    "maxBytes": 10861
+  },
+  "best": {
+    "value": 3620,
+    "holder": "Younes Mouhib",
+    "year": 2026,
+    "source": {
+      "label": "Mouhib, More lower bounds for Hales–Jewett and van der Waerden numbers, Table 2",
+      "url": "https://arxiv.org/html/2611.22205#S6.T2"
+    },
+    "quote": "W(17,3) | >3561 | recurrence of [2] | 3546 | >3620 | 3 274 290",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "MIT-licensed exact coloring",
+      "url": "https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_17_3_N3620.json"
+    }
+  ],
+  "licence": "MIT, Copyright (c) 2026 Younes Mouhib. See ../../LICENSES/MIT-Mouhib.txt. Extracted the coloring field. https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_17_3_N3620.json",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

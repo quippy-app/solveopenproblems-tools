@@ -1,0 +1,44 @@
+{
+  "id": "nt-cunningham-2-1147-plus",
+  "title": "Split the Cunningham cofactor of 2^1147 + 1",
+  "goal": {
+    "direction": "min",
+    "quantity": "solved (0) or not (1)",
+    "unit": "challenge status"
+  },
+  "submission": {
+    "format": "Write two unsigned decimal factors in either order separated by whitespace. For the example cofactor 91, use `7 13`.",
+    "maxBytes": 1024
+  },
+  "best": {
+    "value": 1,
+    "holder": "nobody",
+    "year": 2026,
+    "source": {
+      "label": "Cunningham Project page 149 wanted list",
+      "url": "https://homes.cerias.purdue.edu/~ssw/cun/want149.txt"
+    },
+    "quote": "3.\t2,1147+\tC317",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Cunningham cofactor in November 2026 Appendix C",
+      "url": "https://homes.cerias.purdue.edu/~ssw/cun/appc1126.txt"
+    },
+    {
+      "label": "Subsequent published factors, checked for changes",
+      "url": "https://homes.cerias.purdue.edu/~ssw/cun/page150.txt"
+    },
+    {
+      "label": "FactorDB status",
+      "url": "https://factordb.com/index.php?id=1100000000001501351"
+    }
+  ],
+  "licence": "Individual mathematical constants from https://homes.cerias.purdue.edu/~ssw/cun/appc1126.txt, transcribed as integers. Only the numerical facts defining this instance are included.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

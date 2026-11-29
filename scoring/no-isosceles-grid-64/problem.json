@@ -1,0 +1,40 @@
+{
+  "id": "no-isosceles-grid-64",
+  "title": "No isosceles triples on the 64 by 64 grid",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of grid points",
+    "unit": "points"
+  },
+  "submission": {
+    "format": "Write one point per line as two space-separated nonnegative decimal coordinates. For example, `0 0` on one line and `1 2` on the next scores 2.",
+    "maxBytes": 12608
+  },
+  "best": {
+    "value": 112,
+    "holder": "Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao and Adam Zsolt Wagner (AlphaEvolve)",
+    "year": 2025,
+    "source": {
+      "label": "Georgiev et al., Mathematical exploration and discovery at scale",
+      "url": "https://arxiv.org/html/2511.02864v3#S6.F30"
+    },
+    "quote": "A subset of [64]² of size 112 and a subset of [100]² of size 164, without isosceles triangles.",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Public coordinate notebook",
+      "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/subsets_of_the_grid_with_no_isosceles_triangles/subsets_of_the_grid_with_no_isosceles_triangles.ipynb"
+    },
+    {
+      "label": "July 2026 search reporting the records still stand",
+      "url": "https://numaro.tech/research/no-isosceles-grid-2026/"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/subsets_of_the_grid_with_no_isosceles_triangles/subsets_of_the_grid_with_no_isosceles_triangles.ipynb. Coordinates or integers re-encoded as plain text.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

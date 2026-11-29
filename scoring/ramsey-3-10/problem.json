@@ -1,0 +1,40 @@
+{
+  "id": "ramsey-3-10",
+  "title": "Largest Ramsey graph for 3 versus 10",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of vertices",
+    "unit": "vertices"
+  },
+  "submission": {
+    "format": "The first line gives the positive vertex count. Following lines contain one edge each as two space-separated labels numbered from 0. A file containing only `1` scores 1.",
+    "maxBytes": 7000
+  },
+  "best": {
+    "value": 39,
+    "holder": "Geoffrey Exoo",
+    "year": 1989,
+    "source": {
+      "label": "Exoo, Ramsey graph for R(3,10)",
+      "url": "https://isu.indstate.edu/ge/RAMSEY/r.3.10.html"
+    },
+    "quote": "The two coloring of the edges of K₃₉ which establishes the lower bound is available as a 0-1 adjacency matrix in which color 0 is K₃-free and color 1 is K₁₀-free.",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Independent literature and construction tracking",
+      "url": "https://leapsinbounds.org/constants/ramsey-3-10/"
+    },
+    {
+      "label": "Radziszowski, Small Ramsey Numbers, Table Ia",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/DS1/pdf#page=6"
+    }
+  ],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

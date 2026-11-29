@@ -1,0 +1,44 @@
+{
+  "id": "opt-fjsp-dpp05a",
+  "title": "Flexible job-shop schedule DPP05A",
+  "goal": {
+    "direction": "min",
+    "quantity": "Makespan",
+    "unit": "time units"
+  },
+  "submission": {
+    "format": "Write exactly 196 ASCII lines, one per operation in zero-based operation order. Each line has the zero-based option index and nonnegative integer start time, both at most 12 digits, separated by a space. For example, `0 12` starts the operation at time 12 using its first option. The operations array in instance.json lists [machine, duration] pairs by option index. Its precedences array lists [predecessor, successor] operation pairs.",
+    "maxBytes": 262144
+  },
+  "best": {
+    "value": 2199,
+    "holder": "Marc-Emmanuel Coupvent des Graviers, Lotfi Kobrosly, Christophe Guettier and Tristan Cazenave",
+    "year": 2025,
+    "source": {
+      "label": "ScheduleOpt best-known open bounds",
+      "url": "https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/README.md"
+    },
+    "quote": "dpp05a 10 x 5 flexible jobshop 2195 2199 open CdGKGC2025",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Original benchmark",
+      "url": "https://scheduleopt.github.io/benchmarks/fjsplib#publications-instances"
+    },
+    {
+      "label": "ScheduleOpt benchmark and result history",
+      "url": "https://scheduleopt.github.io/benchmarks/fjsplib#dauzère-pérès-and-paulli-1994"
+    },
+    {
+      "label": "Original distributed instance",
+      "url": "https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/dpp05a.json"
+    }
+  ],
+  "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Stéphane Dauzère-Pérès and Jesper Paulli for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/flexible-jobshop/instances/json/dpp05a.json. Instance data converted to ordered machine-duration options and precedence pairs.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

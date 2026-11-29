@@ -1,0 +1,48 @@
+{
+  "id": "opt-jsp-dmu73",
+  "title": "Job-shop schedule DMU73",
+  "goal": {
+    "direction": "min",
+    "quantity": "Makespan",
+    "unit": "time units"
+  },
+  "submission": {
+    "format": "Write exactly 750 ASCII lines, one per operation in zero-based operation order. Each line has the zero-based option index and nonnegative integer start time, both at most 12 digits, separated by a space. For example, `0 12` starts the operation at time 12 using its first option. The operations array in instance.json lists [machine, duration] pairs by option index. Its precedences array lists [predecessor, successor] operation pairs.",
+    "maxBytes": 262144
+  },
+  "best": {
+    "value": 6132,
+    "holder": "Qihao Liu, Xinyu Li and Liang Gao",
+    "year": 2026,
+    "source": {
+      "label": "ScheduleOpt best-known open bounds",
+      "url": "https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/README.md"
+    },
+    "quote": "dmu73 50 x 15 random 6107 6132 open lb OptalCP | ub LLG2026",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Original benchmark",
+      "url": "https://doi.org/10.1016/S0377-2217(97)00019-2"
+    },
+    {
+      "label": "ScheduleOpt benchmark and result history",
+      "url": "https://scheduleopt.github.io/benchmarks/jsplib#demirkol-mehta-and-uzsoy-1998"
+    },
+    {
+      "label": "Original distributed instance",
+      "url": "https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/dmu73.json"
+    },
+    {
+      "label": "Published machine-order certificate",
+      "url": "https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json"
+    }
+  ],
+  "licence": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). ScheduleOpt benchmark distribution (https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/LICENSE) credits Erol Demirkol, Sanjay Mehta and Reha Uzsoy for the instance. Original data at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/instances/json/dmu73.json. Instance data converted to ordered machine-duration options and precedence pairs. The ScheduleOpt machine-order certificate at https://github.com/ScheduleOpt/benchmarks/blob/65cddc9ca61329b0fba5fa25bb13d919ceb15277/jobshop/solutions/solutions.json was converted to earliest start times. Attribution for the recorded solution is in best.holder.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

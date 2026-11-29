@@ -1,0 +1,48 @@
+{
+  "id": "bio-hp-cubic-136",
+  "title": "HP lattice folding for 3D136",
+  "goal": {
+    "direction": "min",
+    "quantity": "Negative count of nonbonded H–H contacts",
+    "unit": "energy units"
+  },
+  "submission": {
+    "format": "Write 135 moves from R, L, F, B, U and D in one uppercase ASCII line. R/L step along ±x, F/B along ±y, and U/D along ±z. Start at the origin. For example, `RFL` makes three sides of a unit square. A final LF or CRLF is optional.",
+    "maxBytes": 137
+  },
+  "best": {
+    "value": -83,
+    "holder": "Thomas Wüst and David P. Landau",
+    "year": 2012,
+    "source": {
+      "label": "Wüst and Landau, Wang–Landau comparison Table I",
+      "url": "https://arxiv.org/html/1301.3466#S5.T1"
+    },
+    "quote": "3D136 -83 – – – -83 -80",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Hsu et al., Table II with benchmark sequence",
+      "url": "https://arxiv.org/abs/cond-mat/0209366"
+    },
+    {
+      "label": "Boumedine and Bouroubi, Tables 1 and 3",
+      "url": "https://arxiv.org/abs/2105.13226"
+    },
+    {
+      "label": "Wüst and Landau, timing and record provenance",
+      "url": "https://arxiv.org/html/1207.3974v1#S3.T2"
+    },
+    {
+      "label": "October 2026 benchmark status review",
+      "url": "https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/biology/hp-lattice-folding-benchmark-energies.md"
+    }
+  ],
+  "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Sequence in Boumedine and Bouroubi, Table 1, expanded and cross-checked against Hsu et al., Table II. https://arxiv.org/abs/2105.13226",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

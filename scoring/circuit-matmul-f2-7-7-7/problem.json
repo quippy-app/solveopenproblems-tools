@@ -1,0 +1,36 @@
+{
+  "id": "circuit-matmul-f2-7-7-7",
+  "title": "Binary matrix multiplication rank for 7 by 7 by 7",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of bilinear multiplications",
+    "unit": "multiplications"
+  },
+  "submission": {
+    "format": "One term per line with three lowercase hexadecimal masks separated by spaces, without a 0x prefix. Bit $7i+j$ of a mask is the coefficient at row $i$, column $j$, with zero-based indices. Write the first input, second input, and output masks in that order. Each mask must be nonzero. For example, `1 1 1` adds the product of the two top-left entries to the top-left output.",
+    "maxBytes": 14406
+  },
+  "best": {
+    "value": 245,
+    "holder": "Zeke Medley, Anagha Gokul, Quan Luu and Panagiotis Manolios",
+    "year": 2026,
+    "source": {
+      "label": "Medley et al., GPU-Accelerated Search for Fast Matrix Multiplication over F₂",
+      "url": "https://arxiv.org/html/2609.17533#S7"
+    },
+    "quote": "Using this search procedure, we found a rank 245 decomposition of the 7 × 7 × 7 matrix multiplication tensor, improving the previous best known rank by three multiplications.",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Exact construction in Appendix A",
+      "url": "https://arxiv.org/html/2609.17533#A1"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Medley et al.’s Appendix A certificate, decoded and converted to hexadecimal masks. https://arxiv.org/html/2609.17533",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "no-five-on-sphere-grid-12",
+  "title": "No five on a sphere or plane in a 12 by 12 by 12 grid",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of grid points",
+    "unit": "points"
+  },
+  "submission": {
+    "format": "Write one point per line as three space-separated nonnegative decimal coordinates. For example, `0 0 0` is a valid one-point submission.",
+    "maxBytes": 576
+  },
+  "best": {
+    "value": 33,
+    "holder": "Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao and Adam Zsolt Wagner (AlphaEvolve)",
+    "year": 2025,
+    "source": {
+      "label": "Georgiev et al., Mathematical exploration and discovery at scale",
+      "url": "https://arxiv.org/html/2511.02864v3#S6.SS40"
+    },
+    "quote": "We also got the new lower bounds C₆.₆₀(11) ≥ 31 and C₆.₆₀(12) ≥ 33.",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Public coordinate notebook",
+      "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb"
+    },
+    {
+      "label": "November 2026 independent record audit",
+      "url": "https://cairn-commons.com/claims/C-42"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/no_5_on_a_sphere/no_5_on_a_sphere.ipynb. Coordinates or integers re-encoded as plain text.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

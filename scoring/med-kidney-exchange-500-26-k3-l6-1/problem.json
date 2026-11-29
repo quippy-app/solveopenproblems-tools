@@ -1,0 +1,44 @@
+{
+  "id": "med-kidney-exchange-500-26-k3-l6-1",
+  "title": "Kidney exchange with 6-transplant chains, pool 1",
+  "goal": {
+    "direction": "max",
+    "quantity": "Total medical-benefit weight",
+    "unit": "weight points"
+  },
+  "submission": {
+    "format": "Write one exchange per ASCII line, with single spaces between fields. Use `C` followed by 2 to 3 pair IDs, with closure implicit. Use `H` followed by one altruist ID and 1 to 6 pair IDs. Altruists have IDs 0–25 and pairs 26–525. `H 0 26` is a format example. Use the arcs in `instance.json`.",
+    "maxBytes": 4096
+  },
+  "best": {
+    "value": 27376,
+    "holder": "Matteo Petris et al. (BPC)",
+    "year": 2025,
+    "source": {
+      "label": "Petris et al., KEP_hard workbook row 10",
+      "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/603235"
+    },
+    "quote": "KEP_p500_n26_k3_l6_1 500 26 3 6 2039 27495 27491 27451 27376 0.273214 false 5400.903809 5330 27455 27360 0.34602076124567477 false 3600.008",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Petris et al., A Branch-Price-and-Cut Algorithm for the Kidney Exchange Problem",
+      "url": "https://doi.org/10.1287/ijoc.2024.0664"
+    },
+    {
+      "label": "Original v2.0 Dataverse dataset and workbook",
+      "url": "https://doi.org/10.57745/IHQAPY"
+    },
+    {
+      "label": "Original benchmark instance reader and objective",
+      "url": "https://github.com/INFORMSJoC/2024.0664"
+    }
+  ],
+  "licence": "Etalab Open Licence 2.0 (https://spdx.org/licenses/etalab-2.0.html), KEP_hard dataset v2.0 by Petris et al., https://doi.org/10.57745/IHQAPY. Converted KEP_p500_n26_k3_l6_1.txt from an integer matrix to zero-based directed arc triples, omitting only entries marked unavailable (−1).",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

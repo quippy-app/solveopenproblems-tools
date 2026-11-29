@@ -1,0 +1,52 @@
+{
+  "id": "bio-hp-square-100a",
+  "title": "HP lattice folding for S1-11 (2D100a)",
+  "goal": {
+    "direction": "min",
+    "quantity": "Negative count of nonbonded H–H contacts",
+    "unit": "energy units"
+  },
+  "submission": {
+    "format": "Write 99 moves from R, L, F and B in one uppercase ASCII line. R/L step along ±x, F/B along ±y. Start at the origin. For example, `RFL` makes three sides of a unit square. A final LF or CRLF is optional.",
+    "maxBytes": 101
+  },
+  "best": {
+    "value": -48,
+    "holder": "J. L. Zhang and J. S. Liu",
+    "year": 2002,
+    "source": {
+      "label": "Thachuk, Shmygelska and Hoos, Table 1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2071922/#T1"
+    },
+    "quote": "S1-11 100 -48 P6HPH2P5H3PH5PH2P4H2P2H2PH5PH10PH2PH7P11H7P2HPH3P6HPH2",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Replica exchange witnesses reported in Table 2",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2071922/#T2"
+    },
+    {
+      "label": "Independent Wang–Landau results, Table I",
+      "url": "https://arxiv.org/html/1207.3974v1#S3.T2"
+    },
+    {
+      "label": "Exact MINWALK study through S1-9",
+      "url": "https://ssl.lu.usi.ch/entityws/Allegati/12effective.pdf"
+    },
+    {
+      "label": "October 2026 benchmark status review",
+      "url": "https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/biology/hp-lattice-folding-benchmark-energies.md"
+    },
+    {
+      "label": "Hsu et al., Section III(b), earliest record attribution",
+      "url": "https://arxiv.org/abs/cond-mat/0209366"
+    }
+  ],
+  "licence": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Sequence expanded from S1-11 in Thachuk, Shmygelska and Hoos, Table 1. https://pmc.ncbi.nlm.nih.gov/articles/PMC2071922/#T1",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

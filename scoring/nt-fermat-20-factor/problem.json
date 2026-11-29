@@ -1,0 +1,40 @@
+{
+  "id": "nt-fermat-20-factor",
+  "title": "Find a factor of Fermat number F20",
+  "goal": {
+    "direction": "min",
+    "quantity": "solved (0) or not (1)",
+    "unit": "challenge status"
+  },
+  "submission": {
+    "format": "Write one hexadecimal divisor without the 0x prefix, with up to 131072 hex digits. For the example Fermat number F5, `281` denotes its factor 641.",
+    "maxBytes": 131073
+  },
+  "best": {
+    "value": 1,
+    "holder": "nobody",
+    "year": 2026,
+    "source": {
+      "label": "Wilfrid Keller’s Fermat factorisation status",
+      "url": "http://www.prothsearch.com/fermat.html#Composite"
+    },
+    "quote": "20 315653 1987 D. A. Buell & J. Young",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "FactorDB status",
+      "url": "https://factordb.com/index.php?id=1000000000002000020"
+    },
+    {
+      "label": "FermatSearch project status",
+      "url": "https://www.fermatsearch.org/factors/factors.php"
+    }
+  ],
+  "licence": "No third-party files are included. The verifier uses the mathematical definition of F20.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

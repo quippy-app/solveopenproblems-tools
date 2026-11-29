@@ -1,0 +1,40 @@
+{
+  "id": "phys-labs-skew-457",
+  "title": "Lowest autocorrelation energy for 457 skew-symmetric spins",
+  "goal": {
+    "direction": "min",
+    "quantity": "Sum of squared aperiodic autocorrelations",
+    "unit": "energy units"
+  },
+  "submission": {
+    "format": "Write exactly 457 ASCII bits on one line. Use `0` for −1 and `1` for +1, with an optional final LF or CRLF. For example, `110` encodes (+1, +1, −1) and satisfies skew-symmetry at length three.",
+    "maxBytes": 459
+  },
+  "best": {
+    "value": 13532,
+    "holder": "Blaž Pšeničnik, Borko Bošković, Jan Popič and Janez Brest",
+    "year": 2026,
+    "source": {
+      "label": "Pšeničnik et al., Table 3. Energy scored from the published sequence.",
+      "url": "https://arxiv.org/html/2607.09688#Sx4.T3"
+    },
+    "quote": "457 7.5082 7.7169 1ffffffe000ff07e0cc9b9b03663fc61e63c964a794cd279c5e0d97a589e179ca5ed963ccf960e78d265a6d52672b1918cca56b54aaa5555555",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "November 2026 paper on general and restricted proof ranges",
+      "url": "https://arxiv.org/abs/2611.22688"
+    },
+    {
+      "label": "Continuation with later improvements at other lengths",
+      "url": "https://github.com/mdayan8/labs-continuation"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the fixed-length bit sequence in Pšeničnik et al., Table 3. https://arxiv.org/html/2607.09688#Sx4.T3",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

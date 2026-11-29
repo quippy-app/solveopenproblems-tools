@@ -1,0 +1,40 @@
+{
+  "id": "bio-dna-gcrc-8-5",
+  "title": "Largest constant-GC reverse-complement code at 8 bases and distance 5",
+  "goal": {
+    "direction": "max",
+    "quantity": "Number of distinct codewords",
+    "unit": "words"
+  },
+  "submission": {
+    "format": "Write one word per ASCII line, exactly 8 uppercase A, C, G or T letters per row. For example, the one-word codebook `AAAACCCC` has size one. A final LF or CRLF is optional.",
+    "maxBytes": 1280
+  },
+  "best": {
+    "value": 28,
+    "holder": "Numaro AI Autoresearch Team",
+    "year": 2026,
+    "source": {
+      "label": "Numaro technical report NUMARO-2026-011, result table",
+      "url": "https://numaro.tech/research/dna-storage-codes-2026/"
+    },
+    "quote": "GCRC (8,5) 26 28 +2 all conventions; King source",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "King, mathematical definition and earlier comparison table",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v10i1r33"
+    },
+    {
+      "label": "2024 table with additional reverse-distance constraints",
+      "url": "https://arxiv.org/abs/2409.06519"
+    }
+  ],
+  "licence": "The model uses only numerical parameters and includes no external instance data or baseline.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

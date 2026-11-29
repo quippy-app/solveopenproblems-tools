@@ -1,0 +1,31 @@
+{
+  "id": "binary-constant-weight-34-8-7",
+  "title": "Binary codes of length 34, distance 8, weight 7",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of codewords",
+    "unit": "codewords"
+  },
+  "submission": {
+    "format": "Write one word per line as exactly 34 binary digits. The one-word submission `1111111000000000000000000000000000` scores 1.",
+    "maxBytes": 42300
+  },
+  "best": {
+    "value": 607,
+    "holder": "Kerem Dilker",
+    "year": 2026,
+    "source": {
+      "label": "Brouwer, Bounds for binary constant weight codes",
+      "url": "https://aeb.win.tue.nl/codes/Andw.html#d8"
+    },
+    "quote": "607Di-1175",
+    "baseline": null
+  },
+  "references": [],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "bio-dna-gcnl-10-4",
+  "title": "Largest constant-GC no-repeat code at 10 bases and distance 4",
+  "goal": {
+    "direction": "max",
+    "quantity": "Number of distinct codewords",
+    "unit": "words"
+  },
+  "submission": {
+    "format": "Write one word per ASCII line, exactly 10 uppercase A, C, G or T letters per row. For example, the one-word codebook `ACACACACAC` has size one. A final LF or CRLF is optional.",
+    "maxBytes": 34992
+  },
+  "best": {
+    "value": 657,
+    "holder": "Numaro AI Autoresearch Team",
+    "year": 2026,
+    "source": {
+      "label": "Numaro technical report NUMARO-2026-011, result table",
+      "url": "https://numaro.tech/research/dna-storage-codes-2026/"
+    },
+    "quote": "GCNL (10,4) 581 657 +76 strict GC; ROEAO source; CLGBO has 580",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "ROEAO, earlier Table 5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9407506/"
+    },
+    {
+      "label": "Published graphic encoding all 657 words",
+      "url": "https://numaro.tech/assets/research/dna-codes/codeword-barcode.svg"
+    }
+  ],
+  "licence": "The model uses only numerical parameters and includes no external instance data or baseline.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

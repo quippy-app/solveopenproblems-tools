@@ -1,0 +1,31 @@
+{
+  "id": "binary-constant-weight-17-4-5",
+  "title": "Binary codes of length 17, distance 4, weight 5",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of codewords",
+    "unit": "codewords"
+  },
+  "submission": {
+    "format": "Write one word per line as exactly 17 binary digits. The one-word submission `11111000000000000` scores 1.",
+    "maxBytes": 9044
+  },
+  "best": {
+    "value": 444,
+    "holder": "Moshe Milshtein",
+    "year": 2023,
+    "source": {
+      "label": "Brouwer, Bounds for binary constant weight codes",
+      "url": "https://aeb.win.tue.nl/codes/Andw.html#d4"
+    },
+    "quote": "shows A(17,4,5) ≥ 444.",
+    "baseline": null
+  },
+  "references": [],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

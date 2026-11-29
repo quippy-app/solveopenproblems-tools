@@ -1,0 +1,36 @@
+{
+  "id": "ramsey-4-6",
+  "title": "Largest Ramsey graph for 4 versus 6",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of vertices",
+    "unit": "vertices"
+  },
+  "submission": {
+    "format": "The first line gives the positive vertex count. Following lines contain one edge each as two space-separated labels numbered from 0. A file containing only `1` scores 1.",
+    "maxBytes": 7000
+  },
+  "best": {
+    "value": 35,
+    "holder": "Geoffrey Exoo",
+    "year": 2012,
+    "source": {
+      "label": "Exoo, On the Ramsey Number R(4,6)",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i1p66"
+    },
+    "quote": "The author has found 37 new edge colorings of K₃₅ that have no complete graphs of order 4 in the first color, and no complete graphs of order 6 in the second color.",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Independent literature and construction tracking",
+      "url": "https://leapsinbounds.org/constants/ramsey-4-6/"
+    }
+  ],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

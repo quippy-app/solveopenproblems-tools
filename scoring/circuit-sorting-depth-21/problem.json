@@ -1,0 +1,40 @@
+{
+  "id": "circuit-sorting-depth-21",
+  "title": "Fewest layers for sorting 21 inputs",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of parallel comparator layers",
+    "unit": "layers"
+  },
+  "submission": {
+    "format": "One nonempty layer per line, in execution order. Write its wire indices as space-separated pairs with the smaller index first. For example, `0 1 2 3` compares wires 0 and 1, and 2 and 3, in parallel. Submit at most 21 layers.",
+    "maxBytes": 1344
+  },
+  "best": {
+    "value": 12,
+    "holder": "Sherenaz W. Al-Haj Baddar",
+    "year": 2009,
+    "source": {
+      "label": "Dobbelaere, Smallest and fastest sorting networks",
+      "url": "https://bertdobbelaere.github.io/sorting_networks.html#N21L100D12"
+    },
+    "quote": "Sorting network for 21 inputs, 100 CEs, 12 layers:",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Depth attribution in the catalogue",
+      "url": "https://bertdobbelaere.github.io/sorting_networks.html#Baddar09"
+    },
+    {
+      "label": "MIT-licensed comparator data",
+      "url": "https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_21_100_12.json"
+    }
+  ],
+  "licence": "MIT, Copyright (c) 2017 bertdobbelaere. See ../../LICENSES/MIT-SorterHunter.txt. Converted comparator order to earliest legal layers. https://github.com/bertdobbelaere/SorterHunter/blob/3d8b3454bad15062f4b0030052f12d6550f8d89d/Networks/Sorters/Sort_21_100_12.json",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

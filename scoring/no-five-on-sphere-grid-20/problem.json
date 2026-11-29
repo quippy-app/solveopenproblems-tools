@@ -1,0 +1,36 @@
+{
+  "id": "no-five-on-sphere-grid-20",
+  "title": "No five on a sphere or plane in a 20 by 20 by 20 grid",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of grid points",
+    "unit": "points"
+  },
+  "submission": {
+    "format": "Write one point per line as three space-separated nonnegative decimal coordinates. For example, `0 0 0` is a valid one-point submission.",
+    "maxBytes": 960
+  },
+  "best": {
+    "value": 54,
+    "holder": "hashkanna (Mendel Evolve)",
+    "year": 2026,
+    "source": {
+      "label": "Mendel Evolve, published record certificate",
+      "url": "https://github.com/hashkanna/mendel-evolve/blob/9e82377499ea58bf883537257421b04a97f94e4e/results/no5sphere/certificates/n20_54.json"
+    },
+    "quote": "\"score\": 54,",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Exact third-party verification",
+      "url": "https://cairn-commons.com/claims/C-42"
+    }
+  ],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

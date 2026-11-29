@@ -1,0 +1,40 @@
+{
+  "id": "opt-maxcut-g32",
+  "title": "Maximum cut of the G-set graph G32",
+  "goal": {
+    "direction": "max",
+    "quantity": "Signed cut weight",
+    "unit": "weight units"
+  },
+  "submission": {
+    "format": "Submit a string of 2,000 ASCII bits giving the side of each vertex in vertex order 1 through N. For a three-vertex graph, `011` separates vertex 1 from vertices 2 and 3. The edges array in instance.json lists [endpoint, endpoint, signed weight] for each edge.",
+    "maxBytes": 32768
+  },
+  "best": {
+    "value": 1410,
+    "holder": "Hao Geng, Nan Su and Gabriele Cavallaro (matched the published best)",
+    "year": 2026,
+    "source": {
+      "label": "Geng, Su and Cavallaro, Table B1, best-known targets",
+      "url": "https://arxiv.org/html/2610.40515#A2.T1"
+    },
+    "quote": "G32 2,000 1,410 B",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Original G-set files",
+      "url": "https://web.stanford.edu/~yyye/yyye/Gset/"
+    },
+    {
+      "label": "Redistributable original-weight graph archive",
+      "url": "https://zenodo.org/records/14290290"
+    }
+  ],
+  "licence": "Apache License 2.0, full license embedded in instance.json. Graph data from yyye/G32.txt from the Max-Cut benchmark dataset by Vid Eržen, Timotej Hrga, Janez Povh and Jaka Vodeb (https://zenodo.org/records/14290290), converted to an edge array. Original G-set graphs credited to Christoph Helmberg, Franz Rendl and Yinyu Ye.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

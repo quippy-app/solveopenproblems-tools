@@ -1,0 +1,31 @@
+{
+  "id": "binary-constant-weight-30-12-9",
+  "title": "Binary codes of length 30, distance 12, weight 9",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of codewords",
+    "unit": "codewords"
+  },
+  "submission": {
+    "format": "Write one word per line as exactly 30 binary digits. The one-word submission `111111111000000000000000000000` scores 1.",
+    "maxBytes": 2368
+  },
+  "best": {
+    "value": 45,
+    "holder": "Benjamin Meadows",
+    "year": 2026,
+    "source": {
+      "label": "Brouwer, Bounds for binary constant weight codes",
+      "url": "https://aeb.win.tue.nl/codes/Andw.html#d12"
+    },
+    "quote": "A(30,12,9) ≥ 45 and more (emails, 2026-11-26,27).",
+    "baseline": null
+  },
+  "references": [],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

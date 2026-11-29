@@ -1,0 +1,36 @@
+{
+  "id": "comb-schur-7",
+  "title": "Longest 7-color sum-free interval",
+  "goal": {
+    "direction": "max",
+    "quantity": "length of the colored interval",
+    "unit": "integers"
+  },
+  "submission": {
+    "format": "One line of lowercase letters from `abcdefg` with one letter per integer, in order. An optional final newline is allowed. For example, `ab` scores 2. Submit at most 5088 letters.",
+    "maxBytes": 5089
+  },
+  "best": {
+    "value": 1696,
+    "holder": "Fred Rowley",
+    "year": 2021,
+    "source": {
+      "label": "Fred Rowley, An Improved Lower Bound for S(7)",
+      "url": "https://arxiv.org/abs/2107.03560"
+    },
+    "quote": "Thus we show that the Schur number S(7) ≥ 1696 and the multicolour Ramsey number R₇(3) ≥ 1698.",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "April 2026 Ramsey survey, Table XIa",
+      "url": "https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf#page=55"
+    }
+  ],
+  "licence": "No data shipped. The author’s arXiv deposit lists a non-exclusive distribution license.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

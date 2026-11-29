@@ -1,0 +1,44 @@
+{
+  "id": "nt-prime-ap-longest",
+  "title": "Longest arithmetic progression of primes",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of primes",
+    "unit": "primes"
+  },
+  "submission": {
+    "format": "Write the unsigned decimal start, step and length on the first line separated by spaces. A three-term example is `3 2 3` for the primes 3, 5 and 7. For each prime at least 2^64, add a proof row `n a q^e ...` in increasing order of n. Each q must be below 2^64 or certified earlier, each q^e must be the complete power of q in n−1, and their product must exceed the square root of n. The same Pocklington witness a must work for all q on that row. At most 256 witness checks are allowed, counting one per row plus one per prime power.",
+    "maxBytes": 32768
+  },
+  "best": {
+    "value": 27,
+    "holder": "Rob Gahan, PrimeGrid AP26",
+    "year": 2019,
+    "source": {
+      "label": "PrimeGrid's first AP27 announcement",
+      "url": "https://www.pzktupel.de/Documents/First_AP27.pdf"
+    },
+    "quote": "On 23 September 2019, 06:25:41 UTC, PrimeGrid’s AP27 Search (Arithmetic Progression of 27 primes) found the first known progression of 27 primes:",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Current table of largest known progressions",
+      "url": "https://www.pzktupel.de/PAP/aprecords.php#records"
+    },
+    {
+      "label": "Pocklington primality theorem",
+      "url": "https://t5k.org/prove/prove3_1.html"
+    },
+    {
+      "label": "Exhaustive seven-base primality test below 2^64",
+      "url": "https://miller-rabin.appspot.com/"
+    }
+  ],
+  "licence": "One published mathematical witness from https://www.pzktupel.de/Documents/First_AP27.pdf, transcribed into submission format. Only the numerical facts needed to specify this identity are included. Primorial notation is expanded to start and step.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

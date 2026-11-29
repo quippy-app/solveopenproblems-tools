@@ -1,0 +1,40 @@
+{
+  "id": "difference-basis-ratio",
+  "title": "Most efficient difference basis for an integer interval",
+  "goal": {
+    "direction": "min",
+    "quantity": "squared set size divided by the length of the covered interval",
+    "unit": "ratio"
+  },
+  "submission": {
+    "format": "Write 2 to 2,000 distinct nonnegative decimal integers, one per line, each of at most 12 digits. For example, `0` then `1` on the next line scores `4/1`.",
+    "maxBytes": 28000
+  },
+  "best": {
+    "value": "129600/49109",
+    "holder": "Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao and Adam Zsolt Wagner (AlphaEvolve)",
+    "year": 2025,
+    "source": {
+      "label": "Georgiev et al., Mathematical exploration and discovery at scale",
+      "url": "https://arxiv.org/html/2511.02864v3#S6.SS3"
+    },
+    "quote": "Using this code AlphaEvolve managed to find a substantial improvement in the upper bound from 2.6571 to 2.6390.",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Published construction giving the exact fraction",
+      "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/difference_bases/difference_bases.ipynb"
+    },
+    {
+      "label": "EinsteinArena comparison, Table 1",
+      "url": "https://arxiv.org/html/2606.10402v1#S2.T1"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind notebook data, https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/8f447457957deac61e28bf1676746f0753b3b2f8/experiments/difference_bases/difference_bases.ipynb. Coordinates or integers re-encoded as plain text.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

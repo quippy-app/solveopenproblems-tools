@@ -1,0 +1,40 @@
+{
+  "id": "nt-cabtaxi-12",
+  "title": "Smallest Cabtaxi sum with 12 representations",
+  "goal": {
+    "direction": "min",
+    "quantity": "common sum of cubes",
+    "unit": "integer"
+  },
+  "submission": {
+    "format": "Write 12 rows of two nonzero signed decimal bases, each at most 64 digits excluding any minus sign. For example, `1 12` and `9 10` on separate rows represent 1729 twice.",
+    "maxBytes": 2048
+  },
+  "best": {
+    "value": "1796086752557922708257372544",
+    "holder": "Duncan Moore",
+    "year": 2008,
+    "source": {
+      "label": "Christian Boyer's decompositions of best known upper bounds",
+      "url": "http://www.christianboyer.com/taxicab/CabtaxiUpdated.txt"
+    },
+    "quote": "12\t1\t1796086752557922708257372544\t1054219446\t854737002",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Boyer's best known bounds and attribution",
+      "url": "http://www.christianboyer.com/taxicab/"
+    },
+    {
+      "label": "Exact sequence entries and current proved range",
+      "url": "https://oeis.org/A047696/b047696.txt"
+    }
+  ],
+  "licence": "One published mathematical witness from http://www.christianboyer.com/taxicab/CabtaxiUpdated.txt, transcribed into submission format. Only the numerical facts needed to specify this identity are included.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

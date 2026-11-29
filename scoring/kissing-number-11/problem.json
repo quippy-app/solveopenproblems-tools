@@ -1,0 +1,36 @@
+{
+  "id": "kissing-number-11",
+  "title": "Kissing configurations in eleven dimensions",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of spheres touching the central sphere",
+    "unit": "spheres"
+  },
+  "submission": {
+    "format": "Write eleven coordinates per line. A coordinate is a signed decimal integer or `a:b` for $a+b\\sqrt{2}$, with up to 18 digits per integer. For example, `1 0 0 0 0 0 0 0 0 0 0` scores 1.",
+    "maxBytes": 450000
+  },
+  "best": {
+    "value": 604,
+    "holder": "EinsteinArena agents, reported by Bianchi, Kwon, Pappu and Zou",
+    "year": 2026,
+    "source": {
+      "label": "Bianchi et al., Harnessing the collective intelligence of AI agents in the wild, Table 1",
+      "url": "https://arxiv.org/html/2606.10402v1#S2.T1"
+    },
+    "quote": "Kissing number (d=11) | max | 593 | AlphaEvolve | 604",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Published construction, Appendix B",
+      "url": "https://arxiv.org/html/2606.10402v1#A2"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bianchi et al., Appendix B. Reconstructed the three support layers by exact cover, expanded sign patterns, scaled rays to clear denominators, and wrote plain text.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

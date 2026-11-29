@@ -1,0 +1,40 @@
+{
+  "id": "phys-labs-98",
+  "title": "Lowest autocorrelation energy for 98 binary spins",
+  "goal": {
+    "direction": "min",
+    "quantity": "Sum of squared aperiodic autocorrelations",
+    "unit": "energy units"
+  },
+  "submission": {
+    "format": "Write exactly 98 ASCII bits on one line. Use `0` for −1 and `1` for +1, with an optional final LF or CRLF. For example, `110` encodes (+1, +1, −1) at length three.",
+    "maxBytes": 100
+  },
+  "best": {
+    "value": 529,
+    "holder": "Zhiwei Zhang, Jiayu Shen, Niraj Kumar and Marco Pistoia",
+    "year": 2025,
+    "source": {
+      "label": "Zhang et al., improved LABS records, Table 2",
+      "url": "https://arxiv.org/html/2504.00987v2#S4.T2"
+    },
+    "quote": "98 545 529 8.81 9.08 993A76393CDB4BCF78FF00AA8 13",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "November 2026 study, proved and open ranges",
+      "url": "https://arxiv.org/abs/2611.22688"
+    },
+    {
+      "label": "QOBLIB class definition",
+      "url": "https://zib-aopt.github.io/QOBLIB/problem/02/"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Decoded the sequence in Zhang et al., Table 2, retaining leading bits and removing trailing padding. https://arxiv.org/html/2504.00987v2#S4.T2",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

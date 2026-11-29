@@ -1,0 +1,40 @@
+{
+  "id": "ring-loading-discrepancy",
+  "title": "Largest unavoidable ring loading discrepancy",
+  "goal": {
+    "direction": "max",
+    "quantity": "smallest achievable worst cut imbalance",
+    "unit": "normalized load"
+  },
+  "submission": {
+    "format": "Give one positive common denominator on the first line. Follow it with 1 to 18 rows of two nonnegative numerators. Each integer has up to 12 digits. The tiny file `2` then `1 1` scores `1/2`.",
+    "maxBytes": 600
+  },
+  "best": {
+    "value": "9/8",
+    "holder": "Maks23",
+    "year": 2026,
+    "source": {
+      "label": "Maks23, exact ring-loading certificate",
+      "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/issues/12"
+    },
+    "quote": "C ≥ 9/8 = 1.125 > 47/42 ≈ 1.1190.",
+    "baseline": null
+  },
+  "references": [
+    {
+      "label": "Georgiev et al., Mathematical exploration and discovery at scale",
+      "url": "https://arxiv.org/html/2511.02864v3#S6.SS41"
+    },
+    {
+      "label": "Independent exact verification of the 9/8 certificate",
+      "url": "https://carlostoledo.co/reports/alphaevolve-community.html"
+    }
+  ],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "med-ihtc2024-i14",
+  "title": "Hospital timetabling instance i14",
+  "goal": {
+    "direction": "min",
+    "quantity": "Weighted timetable cost",
+    "unit": "penalty points"
+  },
+  "submission": {
+    "format": "UTF-8 JSON with exactly two keys, \"patients\" and \"nurses\", each a list. Give each admitted patient an object with \"id\", integer \"admission_day\" (zero-based), \"room\", and \"operating_theater\". Omit postponed patients or give only \"id\" and \"admission_day\":\"none\". Give each listed nurse an object with \"id\" and \"assignments\", a list of objects with integer \"day\" (zero-based), \"shift\" (\"early\", \"late\", or \"night\"), and \"rooms\" (a list of room IDs). Use the IDs in instance.json and list each patient and nurse at most once. An abbreviated format example is {\"patients\":[{\"id\":\"p0\",\"admission_day\":0,\"room\":\"r0\",\"operating_theater\":\"t0\"}],\"nurses\":[{\"id\":\"n0\",\"assignments\":[{\"day\":0,\"shift\":\"early\",\"rooms\":[\"r0\"]}]}]}.",
+    "maxBytes": 262144
+  },
+  "best": {
+    "value": 9473,
+    "holder": "Uran Lajçi",
+    "year": 2026,
+    "source": {
+      "label": "IHTP organizers' current upper bounds",
+      "url": "https://ihtc2024.github.io/ihtp/index.html#section4"
+    },
+    "quote": "i14 9473 sol_i14.json",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "IHTC 2024 organizers and benchmark download",
+      "url": "https://ihtc2024.github.io/"
+    },
+    {
+      "label": "Competition definition and rules",
+      "url": "https://lirias.kuleuven.be/retrieve/4813acd6-ec8a-416b-8763-7a3d33f8702c"
+    },
+    {
+      "label": "Ceschia et al., competition paper",
+      "url": "https://doi.org/10.1016/j.ordal.2025.200481"
+    },
+    {
+      "label": "Official IHTP C++ validator",
+      "url": "https://github.com/ihtc2024/ihtc2024.github.io/blob/main/assets/files/IHTP_Validator.cc"
+    },
+    {
+      "label": "Uran Lajçi, original record submission and metrics",
+      "url": "https://zenodo.org/records/23786074"
+    },
+    {
+      "label": "IHTC instance licence",
+      "url": "https://ihtc2024.github.io/ihtp/index.html#section6"
+    }
+  ],
+  "licence": "instance.json is the unmodified IHTC 2024 public benchmark i14.json, CC BY 4.0, credited to IHTC 2024 (https://ihtc2024.github.io/, https://ihtc2024.github.io/ihtp/index.html#section6). Cite Ceschia et al. (2025), https://doi.org/10.1016/j.ordal.2025.200481. baseline.txt is Uran Lajçi’s unmodified i14.json from the CC BY 4.0 record deposit (https://zenodo.org/records/23786074), renamed for this package. License terms: https://creativecommons.org/licenses/by/4.0/.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

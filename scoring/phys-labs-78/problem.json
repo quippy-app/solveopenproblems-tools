@@ -1,0 +1,44 @@
+{
+  "id": "phys-labs-78",
+  "title": "Lowest autocorrelation energy for 78 binary spins",
+  "goal": {
+    "direction": "min",
+    "quantity": "Sum of squared aperiodic autocorrelations",
+    "unit": "energy units"
+  },
+  "submission": {
+    "format": "Write exactly 78 ASCII bits on one line. Use `0` for −1 and `1` for +1, with an optional final LF or CRLF. For example, `110` encodes (+1, +1, −1) at length three.",
+    "maxBytes": 80
+  },
+  "best": {
+    "value": 347,
+    "holder": "Joshua Knauer et al. (CECM record catalogue)",
+    "year": 2004,
+    "source": {
+      "label": "QOBLIB LABS best-known table",
+      "url": "https://zib-aopt.github.io/QOBLIB/problem/02/"
+    },
+    "quote": "labs078 78 347 Reference solution ~ Best known ↓ raw",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "Published reference sequence and original provenance",
+      "url": "https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs078.bst.sol"
+    },
+    {
+      "label": "Exhaustive and heuristic status discussion",
+      "url": "https://arxiv.org/html/2504.00987#S5"
+    },
+    {
+      "label": "Joshua Knauer’s 2004 catalogue, with original attributions",
+      "url": "https://github.com/borkob/git_labs/blob/master/results-2016/2004-Knauer-original.html"
+    }
+  ],
+  "licence": "QOBLIB reference solution labs078.bst.sol, credited to QOBLIB and the Joshua Knauer catalogue. CC BY 4.0 under https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/LICENSE.data. Converted one 0 or 1 per line to a single bit string. https://github.com/ZIB-AOPT/QOBLIB/blob/d50de5a4153261a0f1e0d184b38b11537f3c2fef/02-labs/solutions/labs078.bst.sol",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

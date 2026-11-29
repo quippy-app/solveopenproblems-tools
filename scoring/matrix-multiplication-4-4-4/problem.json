@@ -1,0 +1,40 @@
+{
+  "id": "matrix-multiplication-4-4-4",
+  "title": "Bilinear rank for 4 by 4 by 4 matrix multiplication",
+  "goal": {
+    "direction": "min",
+    "quantity": "number of bilinear multiplications",
+    "unit": "multiplications"
+  },
+  "submission": {
+    "format": "First line is a common positive denominator $D$. Then give one term per line, with 16, 16, and 16 coefficients for the two input forms and output matrix, all flattened row by row in that order and separated by spaces. A coefficient is written `a:b` for $(a+bi)/D$, or just `a` when $b=0$. Numerators and the denominator have at most 12 digits each. For a single scalar product, the analogous complete file is `1` then `1 1 1` on the next line.",
+    "maxBytes": 86046
+  },
+  "best": {
+    "value": 48,
+    "holder": "Alexander Novikov et al. (AlphaEvolve)",
+    "year": 2025,
+    "source": {
+      "label": "Novikov et al., AlphaEvolve, Table 3",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf#page=34"
+    },
+    "quote": "⟨4, 4, 4⟩ | 49 [95] | 48",
+    "baseline": "baseline.txt"
+  },
+  "references": [
+    {
+      "label": "AlphaEvolve data notebook",
+      "url": "https://github.com/google-deepmind/alphaevolve_results/blob/master/mathematical_results.ipynb"
+    },
+    {
+      "label": "Sedoglavic, Collection of fast matrix multiplication algorithms",
+      "url": "https://fmm.univ-lille.fr/"
+    }
+  ],
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Google DeepMind data, https://github.com/google-deepmind/alphaevolve_results/blob/master/mathematical_results.ipynb. Transposed the output factor to row-major order and rewrote the exact half-integer entries with common denominator 2.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}

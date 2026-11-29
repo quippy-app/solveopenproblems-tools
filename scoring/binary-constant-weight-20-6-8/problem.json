@@ -1,0 +1,31 @@
+{
+  "id": "binary-constant-weight-20-6-8",
+  "title": "Binary codes of length 20, distance 6, weight 8",
+  "goal": {
+    "direction": "max",
+    "quantity": "number of codewords",
+    "unit": "codewords"
+  },
+  "submission": {
+    "format": "Write one word per line as exactly 20 binary digits. The one-word submission `11111111000000000000` scores 1.",
+    "maxBytes": 23848
+  },
+  "best": {
+    "value": 597,
+    "holder": "Moshe Milshtein",
+    "year": 2026,
+    "source": {
+      "label": "Brouwer, Bounds for binary constant weight codes",
+      "url": "https://aeb.win.tue.nl/codes/Andw.html#d6"
+    },
+    "quote": "Email 2026-10-23, shows A(20,6,8) ≥ 597.",
+    "baseline": null
+  },
+  "references": [],
+  "licence": "No instance or baseline data distributed.",
+  "verifier": {
+    "entry": "verify.py",
+    "timeLimitSeconds": 60,
+    "memoryMb": 1024
+  }
+}
