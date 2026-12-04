@@ -9,8 +9,8 @@ permissions:
   contents: read
 
 jobs:
-  required-ci:
-    name: Required CI
+  tests:
+    name: Scoring tests and client check
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -21,3 +21,48 @@ jobs:
         run: python3 -B -m unittest discover -s scoring -p test_verify.py
       - name: Check that the client starts
         run: python3 -B client/solve.py --help
+
+  # Shared with every Quippy repository (quippy-app/.github security/,
+  # INFRA-1813), pinned to a commit like the OCR action.
+  secret-scan:
+    name: Secret scan
+    permissions:
+      contents: read
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 15
+    steps:
+      - uses: quippy-app/.github/security@dca4b20ac5a86c3e2156bcdadc4046548825889f
+        with:
+          check: secrets
+
+  dependency-review:
+    name: Dependency review
+    permissions:
+      contents: read
+    runs-on: ${{ vars.LINUX_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 15
+    steps:
+      - uses: quippy-app/.github/security@dca4b20ac5a86c3e2156bcdadc4046548825889f
+        with:
+          check: dependencies
+
+  # The organisation's rules require a check with exactly this name on main.
+  # It runs even when a job it needs fails, and passes only if every one succeeded
+  # (a skipped required check would otherwise count as passing).
+  required-ci:
+    name: Required CI
+    if: ${{ always() }}
+    needs: [tests, secret-scan, dependency-review]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Require all CI jobs
+        env:
+          TESTS: ${{ needs.tests.result }}
+          SECRET_SCAN: ${{ needs.secret-scan.result }}
+          DEPENDENCY_REVIEW: ${{ needs.dependency-review.result }}
+        run: |
+          set -eu
+          test "$TESTS" = success
+          test "$SECRET_SCAN" = success
+          test "$DEPENDENCY_REVIEW" = success
