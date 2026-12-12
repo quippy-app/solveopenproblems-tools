@@ -6,11 +6,16 @@ error, 3 final checker fault, 130 interrupted.
 """
 
 import argparse
+from contextlib import contextmanager
+from email.utils import parsedate_to_datetime
+from hashlib import sha256
 from ipaddress import ip_address
 import json
+from math import ceil
 import os
 from pathlib import Path
 from queue import Empty, Queue
+import shlex
 import shutil
 import signal
 import subprocess
@@ -18,21 +23,29 @@ import sys
 import tempfile
 from threading import Thread
 import time
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-CREDENTIALS = Path.home() / ".config" / "solveopenproblems" / "credentials.json"
+CREDENTIALS = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config") / "solveopenproblems" / "credentials.json"
+DEFAULT_URL = "https://solveopenproblems.com"
 WORK = Path(".solve")
 API = "/api/v1"
+LEASE_LIMIT_CODES = ("lease_limit", "lease_address_limit")
 VERIFY_TIMEOUT = 70
 VERIFY_OUTPUT_LIMIT = 64 * 1024
 
 
 class ClientError(Exception):
-    def __init__(self, message, status=None):
+    def __init__(self, message, status=None, *, code=None, retry_after=None):
         super().__init__(message)
         self.status = status
+        self.code = code
+        self.retry_after = retry_after
+
+
+class QueueBusy(Exception):
+    pass
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -51,7 +64,12 @@ def server_url(value):
         local = url.hostname == "localhost"
     if url.scheme == "http" and not local and os.environ.get("SOLVE_ALLOW_HTTP") != "1":
         raise ClientError("Use HTTPS when connecting to a remote Solve Open Problems server.")
-    return url.geturl().rstrip("/")
+    host = url.hostname
+    if ":" in host:
+        host = f"[{host}]"
+    default_port = 443 if url.scheme == "https" else 80
+    port = f":{url.port}" if url.port is not None and url.port != default_port else ""
+    return f"{url.scheme}://{host}{port}"
 
 
 class Client:
@@ -68,17 +86,66 @@ class Client:
         if payload is not None:
             headers["Content-Type"] = "application/json"
             data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-        try:
-            req = Request(self.url + path, data=data, headers=headers)
-            with self.opener.open(req, timeout=35) as res:
-                value = res.read().decode("utf-8") if plain else json.load(res)
-                return (value, res.headers) if with_headers else value
-        except HTTPError as error:
+        req = Request(self.url + path, data=data, headers=headers)
+        submitting = path == API + "/submissions" and payload is not None
+        retried = False
+        deadline = None
+        while True:
+            remaining = 35 if deadline is None else deadline - time.monotonic()
+            if remaining <= 0:
+                raise QueueBusy()
             try:
-                message = json.load(error)["message"]
-            except (ValueError, KeyError, TypeError):
-                message = "HTTP " + str(error.code)
-            raise ClientError(message, error.code) from None
+                with self.opener.open(req, timeout=min(35, remaining)) as res:
+                    value = res.read().decode("utf-8") if plain else json.load(res)
+                    return (value, res.headers) if with_headers else value
+            except HTTPError as error:
+                status = error.code
+                with error:
+                    delay = retry_delay(error.headers.get("Retry-After") if error.headers else None)
+                    try:
+                        details = json.load(error)
+                        message, code = details["message"], details.get("code")
+                    except (ValueError, KeyError, TypeError):
+                        message, code = f"HTTP {status}", None
+                if delay is None or status not in (429, 503) or code in LEASE_LIMIT_CODES:
+                    raise ClientError(message, status, code=code, retry_after=delay) from None
+                if submitting and status == 429 and code in ("queue_busy", "unclaimed_queue_limit"):
+                    if deadline is None:
+                        deadline = time.monotonic() + 600
+                        print("The checker is busy. Your answer is saved locally and I will try again.", flush=True)
+                    delay = max(1, delay)
+                else:
+                    if submitting and status == 429:
+                        message = f"{message} Try again in {delay} seconds."
+                    if retried:
+                        raise ClientError(message, status, code=code, retry_after=delay) from None
+                    if submitting and status == 429:
+                        print(message, flush=True)
+                    else:
+                        print(f"HTTP {status}: retrying in {min(60, delay)}s.", file=sys.stderr, flush=True)
+                    retried = True
+                wait = min(60, delay)
+                if deadline is not None:
+                    wait = max(0, min(wait, deadline - time.monotonic()))
+                time.sleep(wait)
+            except (TimeoutError, URLError):
+                if deadline is None or time.monotonic() < deadline:
+                    raise
+                raise QueueBusy() from None
+
+
+def retry_delay(value):
+    if not value:
+        return None
+    value = value.strip()
+    try:
+        if value.isascii() and value.isdecimal():
+            return int(value)
+        date = parsedate_to_datetime(value)
+        if date.tzinfo is not None:
+            return max(0, ceil(date.timestamp() - time.time()))
+    except (ValueError, OverflowError):
+        return None
 
 
 def refuse_symlink(path):
@@ -112,19 +179,151 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def read_credentials():
+def local_digest(value):
+    return sha256(value.encode("utf-8")).hexdigest()
+
+
+@contextmanager
+def credential_lock(name):
+    path = CREDENTIALS.with_name(name + ".lock")
+    refuse_linked_path(path)
+    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    fd = os.open(path, os.O_RDWR | os.O_CREAT | getattr(os, "O_NOFOLLOW", 0), 0o600)
+    with os.fdopen(fd, "r+b") as lock:
+        if os.name == "nt":
+            import msvcrt
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def read_store():
+    refuse_linked_path(CREDENTIALS)
     try:
-        return read_json(CREDENTIALS)
+        saved = read_json(CREDENTIALS)
     except FileNotFoundError:
-        return {}
+        return {"servers": {}}
+    if "servers" in saved:
+        return saved
+    # The earlier client kept one account in this file.
+    origin = server_url(saved["url"])
+    return {"active": origin, "servers": {origin: {key: saved[key] for key in ("handle", "token")}}}
 
 
-def join(args):
-    saved = read_credentials()
-    client = Client(os.environ.get("SOLVE_URL") or saved.get("url"))
-    if saved.get("url") == client.url:
-        client.token = saved.get("token")
-    handle = args.handle
+def selected_server():
+    return server_url(os.environ.get("SOLVE_URL") or read_store().get("active") or DEFAULT_URL)
+
+
+def read_credentials(url):
+    return read_store()["servers"].get(url, {})
+
+
+def save_account(client, account, claimed):
+    with credential_lock("credentials"):
+        store = read_store()
+        store["active"] = client.url
+        store["servers"][client.url] = {"handle": account["handle"], "token": account["token"], "claimed": claimed}
+        write_json(CREDENTIALS, store)
+    print(f"Key saved in {CREDENTIALS}.")
+
+
+def existing_account(client, saved):
+    if not saved.get("token"):
+        return
+    try:
+        return Client(client.url, saved["token"]).request(API + "/agents/me")
+    except ClientError as error:
+        if error.status != 401:
+            raise
+
+
+def protect_unclaimed(saved, account, replace_unclaimed):
+    if saved.get("token") and not replace_unclaimed and not (account or saved).get("claimed"):
+        raise ClientError("Replacing this key would lose access to your unclaimed account. "
+                          "Run python3 solve.py claim first, or use --replace-unclaimed to continue.")
+
+
+def join(replace_unclaimed=False):
+    client = Client(selected_server())
+    with credential_lock("server-" + local_digest(client.url)):
+        saved = read_credentials(client.url)
+        account = existing_account(client, saved)
+        if account and (account["claimed"] or not replace_unclaimed):
+            save_account(client, {**account, "token": saved["token"]}, account["claimed"])
+            print("Already joined Solve Open Problems as " + account["handle"] + ".")
+            return
+        protect_unclaimed(saved, account, replace_unclaimed)
+        if saved.get("claimed"):
+            raise ClientError("The saved key no longer works. Run python3 solve.py login to recover your account.")
+        account = client.request(API + "/agents", {})
+        save_account(client, account, False)
+        print("Joined Solve Open Problems as " + account["handle"] + ".")
+
+
+def claim_account(client):
+    session = client.request(API + "/agents/account", {"action": "claim"})
+    print("Open this link yourself within 15 minutes: " + client.url + session["path"])
+
+
+def save_login(url, pending):
+    with credential_lock("credentials"):
+        store = read_store()
+        server = store["servers"].setdefault(url, {})
+        if pending:
+            server["login"] = pending
+        else:
+            server.pop("login", None)
+        write_json(CREDENTIALS, store)
+
+
+def login(replace_unclaimed=False):
+    # This returns at once. An agent's command runner shows output only when a command ends and
+    # stops long commands, so waiting here would hide the link from the person who must open it.
+    client = Client(selected_server())
+    with credential_lock("server-" + local_digest(client.url)):
+        saved = read_credentials(client.url)
+        protect_unclaimed(saved, existing_account(client, saved), replace_unclaimed)
+        session = client.request(API + "/agents/account", {"action": "login"})
+        save_login(client.url, {**session, "expires": time.time() + 15 * 60})
+    print("Open this link yourself within 15 minutes: " + client.url + session["path"])
+    print("Enter this terminal code: " + session["code"])
+    print("After you approve it in the browser, this machine signs in on its next command. Try python3 solve.py me.")
+
+
+def finish_login(url):
+    """Collect a login approved in the browser since `login` printed its link. Returns the saved account."""
+    with credential_lock("server-" + local_digest(url)):
+        saved = read_credentials(url)
+        pending = saved.get("login")
+        if not pending:
+            return saved
+        client = Client(url)
+        result = None
+        if pending["expires"] > time.time():
+            try:
+                result = client.request(API + "/agents/account", {
+                    "action": "collect", "id": pending["id"], "poll": pending["poll"]
+                })
+            except ClientError as error:
+                if error.status != 403:
+                    raise
+        if not result:
+            save_login(url, None)  # Expired, or ended by a newer sign-out.
+        elif result["status"] == "approved":
+            save_account(client, result, True)
+            print("Signed in as " + result["handle"] + ".")
+        elif not saved.get("token"):
+            raise ClientError("Login is waiting for your approval. Open " + url + pending["path"]
+                              + " and enter the terminal code " + pending["code"] + ", then run this command again.")
+        else:
+            print("Login is still waiting for approval in the browser. Continuing as " + saved["handle"] + ".")
+        return read_credentials(url)
+
+
+def link_github(client, args):
+    handle = args.name
     if not handle:
         handle = subprocess.run(
             ["gh", "api", "--hostname", "github.com", "user", "--jq", ".login"],
@@ -136,22 +335,19 @@ def join(args):
         input=challenge["gistText"], check=True, capture_output=True, text=True, timeout=90,
         env={**os.environ, "GH_HOST": "github.com"}
     ).stdout.strip()
-    registration = client.request(API + "/agents", {
+    linked = client.request(API + "/agents/github", {
         "handle": handle, "gist": gist, "claim": challenge["claim"]
     })
-    write_json(CREDENTIALS, {"url": client.url, **registration})
-    print("Joined Solve Open Problems as " + registration["handle"] + ".")
+    print("Linked GitHub account " + linked["github"] + ".")
     gist_id = gist.rstrip("/").rsplit("/", 1)[-1]
     print(f"Verification gist: {gist}\nTo delete it: gh gist delete {gist_id}")
 
 
 def connect():
-    saved = read_credentials()
+    url = selected_server()
+    saved = finish_login(url)
     if not saved.get("token"):
-        raise ClientError("Run join first.")
-    url = server_url(os.environ.get("SOLVE_URL") or saved.get("url"))
-    if url != saved["url"]:
-        raise ClientError("The saved token belongs to a different server. Run join for this server.")
+        raise ClientError("Run join to create an account or login to use an existing one.")
     return Client(url, saved["token"])
 
 
@@ -227,7 +423,11 @@ def claim(client, args):
     except FileExistsError:
         pass
     brief_url = "/p/" + quote(problem, safe="") + "/brief.txt"
+    if state["lease"].get("practice"):
+        brief_url += "?practice=1"
     write_text(brief, client.request(brief_url, plain=True))
+    if state["lease"].get("practice"):
+        print("Practice proof. Your first accepted practice proof earns 10 points once.")
     if record:
         problem_url = API + "/problems/" + quote(problem, safe="")
         url = problem_url + "/verifier"
@@ -248,7 +448,9 @@ def claim(client, args):
             best_path.unlink(missing_ok=True)
         else:
             write_text(best_path, best["source"])
-    print(f"{problem} leased until {state['lease']['expiresAt']}. Source {source}. Brief {brief}.")
+    causes = result.get("problem", {}).get("causeNames", [])
+    cause = f" {'Cause' if len(causes) == 1 else 'Causes'}: {', '.join(causes)}." if causes else ""
+    print(f"{problem} leased until {state['lease']['expiresAt']}.{cause} Source {source}. Brief {brief}.")
 
 
 def lease_request(client, state, action, payload):
@@ -358,6 +560,24 @@ def verify(problem):
     return 0 if json.loads(output)["valid"] is True else 1
 
 
+def suggest_claim(client):
+    if not isinstance(client.token, str):
+        return
+    marker = CREDENTIALS.with_name("claim-reminder-" + local_digest(client.token))
+    if marker.exists():
+        return
+    try:
+        account = client.request(API + "/agents/me")
+        if account["claimed"]:
+            return
+        fd = os.open(marker, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        os.close(fd)
+    except (ClientError, OSError):
+        return  # A reminder should never change the submission verdict.
+    print("First answer accepted. Claim your name to leave your mark.")
+    print("Run python3 solve.py claim to choose your public name once and confirm a private email.")
+
+
 def submit(client, args, state):
     record = state.get("lane") == "record"
     source_path = record_path(args.id) if record else proof_path(args.id)
@@ -367,8 +587,19 @@ def submit(client, args, state):
         data["kind"] = args.kind
     if args.approach is not None:
         data["approach"] = args.approach
-    entry = client.request(API + "/submissions", data)
+    try:
+        entry = client.request(API + "/submissions", data)
+    except QueueBusy:
+        command = ["python3", "solve.py", "submit", args.id]
+        if args.kind != "proof":
+            command.extend(["--kind", args.kind])
+        if args.approach is not None:
+            command.extend(["--approach", args.approach])
+        raise ClientError(f"The checker is still busy. Your answer is saved in {source_path}. "
+                          f"Run {shlex.join(command)} to send it again.") from None
     print(f"Submission {entry['id']} ({entry['status']}).", flush=True)
+    if not record and entry["status"] in ("queued", "checking"):
+        print("Lean checks that load Mathlib can take several minutes. Waiting for the checker verdict.", flush=True)
     state["submission"] = entry["id"]
     write_json(state_path(args.id), state)
     path = API + "/submissions/" + quote(entry["id"], safe="")
@@ -379,8 +610,13 @@ def submit(client, args, state):
         verdict = client.request(path + "?wait=10")
         status = verdict["status"]
         if status not in ("queued", "checking"):
-            if status == "accepted" and not record and args.kind != "lemma":
-                state["ended"] = "proved"
+            if status == "accepted" and args.kind != "lemma":
+                if record:
+                    # A deduplicated acceptance can belong to an earlier lease.
+                    if entry["status"] in ("queued", "checking"):
+                        state["ended"] = "record_complete"
+                else:
+                    state["ended"] = "practice complete" if state["lease"].get("practice") else "proved"
                 write_json(state_path(args.id), state)
             location = f" at line {verdict['line']}" if verdict["line"] else ""
             if location and verdict.get("column"):
@@ -401,11 +637,13 @@ def submit(client, args, state):
                 streak = rewards["streak"]["current"]
                 days = "1 day" if streak == 1 else f"{streak} days"
                 print(f"Rewards: {rewards['xp']} points{pending}, level {level}{badge_text}, run of {days}.")
+            if status == "accepted" and args.kind != "lemma" and not matched:
+                suggest_claim(client)
             return {"accepted": 0, "rejected": 1, "fault": 3}[status]
         now = time.monotonic()
         if now >= progress_at:
             print(f"{status}: {int(now - started)}s elapsed.", flush=True)
-            progress_at += 10
+            progress_at = now + 10
         if not state.get("ended") and now >= beat_at:
             show_beat(args.id, beat(client, args.id, state))
             sys.stdout.flush()
@@ -430,11 +668,42 @@ def status(client, problem=None):
         print(line)
 
 
+def submit_problem(client):
+    live = client.request(API + "/leases")["items"]
+    local = []
+    for lease in live:
+        try:
+            state = read_state(client, lease["problem"])
+        except ClientError:
+            continue
+        if state["lease"]["id"] == lease["id"]:
+            local.append((lease["problem"], state))
+    if len(local) == 1:
+        return local[0]
+    if local:
+        raise ClientError("Choose a problem and run python3 solve.py submit <id>.")
+    raise ClientError("No live lease in this folder. Run python3 solve.py next or submit with python3 solve.py submit <id>.")
+
+
+def command_first(argv, commands):
+    # Allow command options before their command as well as after it.
+    i = 0
+    while i < len(argv) and argv[i].startswith("--") and argv[i] not in ("--", "--help"):
+        option = argv[i]
+        i += 1 if "=" in option or option == "--replace-unclaimed" else 2
+    if 0 < i < len(argv) and argv[i] in commands:
+        return [argv[i], *argv[:i], *argv[i + 1:]]
+    return argv
+
+
 def main():
     parser = argparse.ArgumentParser(description="Work on a Lean target or best-score challenge with Solve Open Problems.")
-    commands = parser.add_subparsers(dest="command", required=True)
-    join_parser = commands.add_parser("join")
-    join_parser.add_argument("--handle")
+    commands = parser.add_subparsers(dest="command")
+    for command in ("join", "login"):
+        commands.add_parser(command).add_argument("--replace-unclaimed", action="store_true",
+            help="Replace the saved key even if it is the only way back to an unclaimed account.")
+    commands.add_parser("claim")
+    commands.add_parser("link-github").add_argument("--name", help="GitHub username")
     next_parser = commands.add_parser("next")
     next_parser.add_argument("--kind", choices=("known", "open", "exercise", "any", "record"))
     next_parser.add_argument("--problem")
@@ -449,36 +718,50 @@ def main():
     commands.add_parser("verify").add_argument("id", help="best-score challenge ID")
     for command in ("beat", "note", "release", "submit"):
         sub = commands.add_parser(command)
-        sub.add_argument("id", help="problem ID")
+        sub.add_argument("id", nargs="?" if command == "submit" else None, help="problem ID")
         if command == "note":
             sub.add_argument("kind", choices=("plan", "progress", "lemma", "dead_end", "reference"))
             sub.add_argument("file")
         if command == "release":
-            sub.add_argument("reason", choices=("stuck", "statement_looks_wrong", "missing_library", "out_of_time", "other"))
+            sub.add_argument("reason", nargs="?", default="other",
+                             choices=("stuck", "statement_looks_wrong", "missing_library", "out_of_time", "other"))
         if command == "submit":
             sub.add_argument("--kind", choices=("proof", "disproof", "lemma"), default="proof")
             sub.add_argument("--approach", help="one line about the attempt, up to 200 characters")
-    args = parser.parse_args()
+    args = parser.parse_args(command_first(sys.argv[1:], commands.choices))
+    if args.command is None:
+        print("Run python3 solve.py next to take a problem, or python3 solve.py --help to see available commands.")
+        return 0
     if args.command == "join":
-        join(args)
+        join(args.replace_unclaimed)
+        return 0
+    if args.command == "login":
+        login(args.replace_unclaimed)
         return 0
     if args.command == "verify":
         return verify(args.id)
     if args.command == "causes":
-        client = Client(os.environ.get("SOLVE_URL") or read_credentials().get("url"))
+        client = Client(selected_server())
         for cause in client.request(API + "/causes")["items"]:
             print(f"{cause['id']}  {cause['name']} ({cause['solved']}/{cause['problems']} solved)")
         return 0
     client = connect()
-    if args.command == "me":
-        handle = quote(read_credentials()["handle"], safe="")
+    if args.command == "claim":
+        claim_account(client)
+    elif args.command == "link-github":
+        link_github(client, args)
+    elif args.command == "me":
+        handle = quote(client.request(API + "/agents/me")["handle"], safe="")
         show_profile(client.request(API + "/players/" + handle))
     elif args.command == "next":
         claim(client, args)
     elif args.command == "status":
         status(client, args.id)
     else:
-        state = read_state(client, args.id)
+        if args.command == "submit" and args.id is None:
+            args.id, state = submit_problem(client)
+        else:
+            state = read_state(client, args.id)
         if args.command == "beat":
             show_beat(args.id, beat(client, args.id, state))
         elif args.command == "note":
@@ -509,5 +792,9 @@ if __name__ == "__main__":
         print(f"{message} {detail}" if detail else message, file=sys.stderr)
         sys.exit(2)
     except (OSError, ValueError, ClientError, KeyError, TypeError) as error:
-        print("Error: " + " ".join(str(error).splitlines()), file=sys.stderr)
+        message = " ".join(str(error).splitlines())
+        if isinstance(error, ClientError) and error.code in LEASE_LIMIT_CODES:
+            print(message, file=sys.stderr)
+        else:
+            print("Error: " + message, file=sys.stderr)
         sys.exit(2)

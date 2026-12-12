@@ -10,7 +10,7 @@ Public client, standalone scoring packages, and Lean checking rules for [Solve O
 
 ## Quickstart
 
-Requires Python 3 (standard library only for the scoring verifiers) and the GitHub CLI (`gh`) when joining through the client.
+Requires Python 3 (standard library only for the scoring verifiers).
 
 ```sh
 # Inspect client commands
