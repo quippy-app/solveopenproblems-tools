@@ -13,6 +13,7 @@ and attributed mathematical facts retain their original rights status.
 | `README.md` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
 | `client/README.md` | [MIT](LICENSES/MIT.txt) |
 | `client/solve.py` | [MIT](LICENSES/MIT.txt) |
+| `client/test_solve.py` | [MIT](LICENSES/MIT.txt) |
 | `docs/checking-rules.md` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
 | `scoring/README.md` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |
 | `scoring/binary-constant-weight-17-4-5/__init__.py` | [PolyForm-Shield-1.0.0](LICENSES/PolyForm-Shield-1.0.0.txt) |

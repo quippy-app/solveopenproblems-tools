@@ -407,7 +407,8 @@ def submit(client, args, state):
             print(f"{status}: {int(now - started)}s elapsed.", flush=True)
             progress_at += 10
         if not state.get("ended") and now >= beat_at:
-            beat(client, args.id, state)
+            show_beat(args.id, beat(client, args.id, state))
+            sys.stdout.flush()
             beat_at = time.monotonic() + 300
 
 
