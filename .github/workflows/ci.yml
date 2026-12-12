@@ -19,6 +19,8 @@ jobs:
           persist-credentials: false
       - name: Run every scoring package's tests
         run: python3 -B -m unittest discover -s scoring -p test_verify.py
+      - name: Test the client
+        run: python3 -B -m unittest discover -s client -p test_solve.py
       - name: Check that the client starts
         run: python3 -B client/solve.py --help
 
