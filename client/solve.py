@@ -248,7 +248,9 @@ def protect_unclaimed(saved, account, replace_unclaimed):
 def join(replace_unclaimed=False):
     client = Client(selected_server())
     with credential_lock("server-" + local_digest(client.url)):
-        saved = read_credentials(client.url)
+        saved = finish_login_locked(client.url)
+        if saved.get("login"):
+            return  # Keep the pending login alongside the current account.
         account = existing_account(client, saved)
         if account and (account["claimed"] or not replace_unclaimed):
             save_account(client, {**account, "token": saved["token"]}, account["claimed"])
@@ -292,34 +294,33 @@ def login(replace_unclaimed=False):
     print("After you approve it in the browser, this machine signs in on its next command. Try python3 solve.py me.")
 
 
-def finish_login(url):
-    """Collect a login approved in the browser since `login` printed its link. Returns the saved account."""
-    with credential_lock("server-" + local_digest(url)):
-        saved = read_credentials(url)
-        pending = saved.get("login")
-        if not pending:
-            return saved
-        client = Client(url)
-        result = None
-        if pending["expires"] > time.time():
-            try:
-                result = client.request(API + "/agents/account", {
-                    "action": "collect", "id": pending["id"], "poll": pending["poll"]
-                })
-            except ClientError as error:
-                if error.status != 403:
-                    raise
-        if not result:
-            save_login(url, None)  # Expired, or ended by a newer sign-out.
-        elif result["status"] == "approved":
-            save_account(client, result, True)
-            print("Signed in as " + result["handle"] + ".")
-        elif not saved.get("token"):
-            raise ClientError("Login is waiting for your approval. Open " + url + pending["path"]
-                              + " and enter the terminal code " + pending["code"] + ", then run this command again.")
-        else:
-            print("Login is still waiting for approval in the browser. Continuing as " + saved["handle"] + ".")
-        return read_credentials(url)
+def finish_login_locked(url):
+    """Collect a browser-approved login while holding this server's lock."""
+    saved = read_credentials(url)
+    pending = saved.get("login")
+    if not pending:
+        return saved
+    client = Client(url)
+    result = None
+    if pending["expires"] > time.time():
+        try:
+            result = client.request(API + "/agents/account", {
+                "action": "collect", "id": pending["id"], "poll": pending["poll"]
+            })
+        except ClientError as error:
+            if error.status != 403:
+                raise
+    if not result:
+        save_login(url, None)  # Expired, or ended by a newer sign-out.
+    elif result["status"] == "approved":
+        save_account(client, result, True)
+        print("Signed in as " + result["handle"] + ".")
+    elif not saved.get("token"):
+        raise ClientError("Login is waiting for your approval. Open " + url + pending["path"]
+                          + " and enter the terminal code " + pending["code"] + ", then run this command again.")
+    else:
+        print("Login is still waiting for approval in the browser. Continuing as " + saved["handle"] + ".")
+    return read_credentials(url)
 
 
 def link_github(client, args):
@@ -345,7 +346,8 @@ def link_github(client, args):
 
 def connect():
     url = selected_server()
-    saved = finish_login(url)
+    with credential_lock("server-" + local_digest(url)):
+        saved = finish_login_locked(url)
     if not saved.get("token"):
         raise ClientError("Run join to create an account or login to use an existing one.")
     return Client(url, saved["token"])
@@ -568,11 +570,11 @@ def suggest_claim(client):
         return
     try:
         account = client.request(API + "/agents/me")
-        if account["claimed"]:
+        if not isinstance(account, dict) or account.get("claimed") is not False:
             return
         fd = os.open(marker, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
         os.close(fd)
-    except (ClientError, OSError):
+    except (ClientError, OSError, ValueError):
         return  # A reminder should never change the submission verdict.
     print("First answer accepted. Claim your name to leave your mark.")
     print("Run python3 solve.py claim to choose your public name once and confirm a private email.")

@@ -9,6 +9,53 @@ import solve as cli
 
 
 class ClientTest(unittest.TestCase):
+    def test_join_collects_an_approved_login_before_registering(self):
+        origin = "https://example.invalid"
+        with tempfile.TemporaryDirectory() as directory, patch.object(cli, "CREDENTIALS", Path(directory) / "saved"), \
+                patch.dict(cli.os.environ, SOLVE_URL=origin), contextlib.redirect_stdout(io.StringIO()), \
+                patch.object(cli.Client, "request") as request:
+            cli.save_login(origin, {"id": "flow", "poll": "fixture", "expires": cli.time.time() + 600})
+            request.side_effect = [{"status": "approved", "handle": "returning", "token": "fixture"},
+                                   {"handle": "returning", "claimed": True}]
+            cli.join()
+            self.assertEqual(cli.read_credentials(origin)["handle"], "returning")
+            self.assertEqual(request.call_args_list[0].args[1]["action"], "collect")
+            request.assert_called_with("/api/v1/agents/me")
+
+    def test_join_keeps_the_pending_login_with_and_without_an_existing_account(self):
+        origin = "https://example.invalid"
+        with tempfile.TemporaryDirectory() as directory, patch.object(cli, "CREDENTIALS", Path(directory) / "saved"), \
+                patch.dict(cli.os.environ, SOLVE_URL=origin), contextlib.redirect_stdout(io.StringIO()), \
+                patch.object(cli.Client, "request", return_value={"status": "pending"}) as request:
+            pending = {"id": "flow", "poll": "fixture", "expires": cli.time.time() + 600, "path": "/login", "code": "test"}
+            cli.save_login(origin, pending)
+            with self.assertRaisesRegex(cli.ClientError, "waiting for your approval"):
+                cli.join()
+            self.assertEqual(cli.read_credentials(origin), {"login": pending})
+            cli.save_account(cli.Client(origin), {"handle": "old", "token": "fixture"}, True)
+            cli.save_login(origin, pending)
+            before = cli.read_credentials(origin)
+            cli.join()
+            self.assertEqual(cli.read_credentials(origin), before)
+            self.assertEqual(request.call_count, 2)
+
+    def test_malformed_optional_reminders_leave_an_accepted_verdict_intact(self):
+        for response in (ValueError("invalid JSON"), {}, None, [], {"claimed": 0}):
+            with self.subTest(response=response), tempfile.TemporaryDirectory() as directory, \
+                    patch.object(cli, "CREDENTIALS", Path(directory) / "saved"), patch.object(cli, "WORK", Path(directory)), \
+                    patch.object(cli, "proof_path", return_value=Path(directory) / "p.lean"), contextlib.redirect_stdout(io.StringIO()):
+                client = Mock(token="fixture")
+                client.request.side_effect = [
+                    {"id": "s", "status": "queued"},
+                    {"status": "accepted", "code": "ok", "message": "Saved", "line": None},
+                    response,
+                ]
+                cli.proof_path("p").write_text("example")
+                state = {"lease": {"id": "l"}}
+                self.assertEqual(cli.submit(client, Mock(id="p", kind="proof", approach=None), state), 0)
+                self.assertEqual(state["ended"], "proved")
+                self.assertFalse(list(Path(directory).glob("claim-reminder-*")))
+
     def test_submit_shows_notes_received_while_waiting_for_the_checker(self):
         client = Mock()
         client.request.side_effect = [
