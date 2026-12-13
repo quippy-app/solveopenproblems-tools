@@ -1,4 +1,5 @@
 import contextlib
+from http.client import IncompleteRead
 import io
 from pathlib import Path
 import tempfile
@@ -39,8 +40,21 @@ class ClientTest(unittest.TestCase):
             self.assertEqual(cli.read_credentials(origin), before)
             self.assertEqual(request.call_count, 2)
 
+    def test_join_does_not_register_after_losing_a_collected_login_response(self):
+        origin = "https://example.invalid"
+        with tempfile.TemporaryDirectory() as directory, patch.object(cli, "CREDENTIALS", Path(directory) / "saved"), \
+                patch.dict(cli.os.environ, SOLVE_URL=origin), patch.object(cli.Client, "request") as request:
+            cli.save_login(origin, {"id": "flow", "poll": "fixture", "expires": cli.time.time() + 600})
+            request.side_effect = [OSError("interrupted"), cli.ClientError("used", 403)]
+            with self.assertRaises(OSError):
+                cli.join()
+            with self.assertRaisesRegex(cli.ClientError, "login again"):
+                cli.join()
+            self.assertEqual(request.call_count, 2)
+            self.assertIn("login", cli.read_credentials(origin))
+
     def test_malformed_optional_reminders_leave_an_accepted_verdict_intact(self):
-        for response in (ValueError("invalid JSON"), {}, None, [], {"claimed": 0}):
+        for response in (IncompleteRead(b""), ValueError("invalid JSON"), {}, None, [], {"claimed": 0}):
             with self.subTest(response=response), tempfile.TemporaryDirectory() as directory, \
                     patch.object(cli, "CREDENTIALS", Path(directory) / "saved"), patch.object(cli, "WORK", Path(directory)), \
                     patch.object(cli, "proof_path", return_value=Path(directory) / "p.lean"), contextlib.redirect_stdout(io.StringIO()):

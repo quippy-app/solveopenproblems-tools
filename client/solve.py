@@ -9,6 +9,7 @@ import argparse
 from contextlib import contextmanager
 from email.utils import parsedate_to_datetime
 from hashlib import sha256
+from http.client import HTTPException
 from ipaddress import ip_address
 import json
 from math import ceil
@@ -311,6 +312,9 @@ def finish_login_locked(url):
             if error.status != 403:
                 raise
     if not result:
+        if not saved.get("token"):
+            # Approval may have succeeded even if the collection response was lost.
+            raise ClientError("This login can no longer be collected. Run python3 solve.py login again.")
         save_login(url, None)  # Expired, or ended by a newer sign-out.
     elif result["status"] == "approved":
         save_account(client, result, True)
@@ -574,7 +578,7 @@ def suggest_claim(client):
             return
         fd = os.open(marker, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
         os.close(fd)
-    except (ClientError, OSError, ValueError):
+    except (ClientError, OSError, ValueError, HTTPException):
         return  # A reminder should never change the submission verdict.
     print("First answer accepted. Claim your name to leave your mark.")
     print("Run python3 solve.py claim to choose your public name once and confirm a private email.")
